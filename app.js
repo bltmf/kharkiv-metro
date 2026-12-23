@@ -550,9 +550,9 @@
     const mockDoorAccents = [...document.querySelectorAll('.mock-door-accent')];
     const mockLineBtns = [...document.querySelectorAll('[data-mock-line]')];
     const mockConfig = {
-        hzl: { src: 'assets/strip-hzl-2.svg', color: '#D32C33' },
-        sl:  { src: 'assets/strip-sl-1.svg',  color: '#0D79AF' },
-        al:  { src: 'assets/strip-al-1.svg',  color: '#00914D' }
+        hzl: { src: 'assets/strip-hzl-2.webp', color: '#D32C33' },
+        sl:  { src: 'assets/strip-sl-1.webp',  color: '#0D79AF' },
+        al:  { src: 'assets/strip-al-1.webp',  color: '#00914D' }
     };
     mockLineBtns.forEach(b => b.addEventListener('click', () => {
         const c = mockConfig[b.dataset.mockLine];
