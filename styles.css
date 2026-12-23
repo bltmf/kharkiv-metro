@@ -1,0 +1,1143 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('assets/fonts/Montserrat-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('assets/fonts/Montserrat-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('assets/fonts/Montserrat-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('assets/fonts/Montserrat-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('assets/fonts/Montserrat-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('assets/fonts/Montserrat-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --bg: #050607;
+    --lobby-bg: #FDFDF3;
+    --ink: #F3F4F6;
+    --ink-muted: #848B94;
+    --hairline: rgba(255, 255, 255, 0.11);
+    --hairline-strong: rgba(255, 255, 255, 0.22);
+
+    --red: #D32C33;
+    --blue: #0D79AF;
+    --green: #00914D;
+    --green-dark: #006837;
+    --steel: #628FA4;
+
+    --max-w: 1360px;
+    --pad-x: clamp(20px, 4vw, 60px);
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+}
+
+body {
+    background: var(--bg);
+    color: var(--ink);
+    overflow-x: clip;
+    line-height: 1.5;
+}
+
+img, svg {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+}
+
+.frame {
+    width: 100%;
+    max-width: var(--max-w);
+    margin-inline: auto;
+    padding-inline: var(--pad-x);
+    position: relative;
+}
+
+/* Typography */
+.h-display {
+    font-size: clamp(28px, 4.4vw, 64px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.036em;
+}
+.h-stage {
+    font-size: clamp(22px, 2.7vw, 40px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+}
+.tone-muted {
+    color: var(--ink-muted);
+    font-weight: 500;
+}
+.tone-bright {
+    color: var(--ink);
+}
+.lead {
+    font-size: clamp(15px, 1.25vw, 18px);
+    line-height: 1.58;
+    color: #B4BBC3;
+    max-width: 54ch;
+}
+
+/* ==========================================================================
+   BORDERLESS FROSTED-BLUR TEXT BACKDROPS (no heavy school boxes!)
+   ========================================================================== */
+.frost-panel {
+    background: rgba(6, 8, 11, 0.56);
+    backdrop-filter: blur(26px) saturate(140%);
+    -webkit-backdrop-filter: blur(26px) saturate(140%);
+    border-left: 2px solid rgba(255, 255, 255, 0.24);
+    padding: clamp(18px, 2vw, 28px) clamp(22px, 2.4vw, 32px);
+    color: #F3F4F6;
+    max-width: 520px;
+}
+.frost-panel.is-light {
+    background: rgba(253, 253, 243, 0.64);
+    border-left: 2px solid rgba(16, 19, 22, 0.28);
+    color: #101316;
+}
+.frost-panel.is-light .tone-muted { color: #54606A; }
+.frost-panel.is-light .tone-bright { color: #0F1215; }
+.frost-panel.is-light p { color: #283037; }
+
+/* Full-width bottom frosted blur strip for #morph */
+.frost-bottom-band {
+    background: linear-gradient(180deg, rgba(253, 253, 243, 0.42) 0%, rgba(253, 253, 243, 0.80) 100%);
+    backdrop-filter: blur(28px) saturate(135%);
+    -webkit-backdrop-filter: blur(28px) saturate(135%);
+    border-top: 1px solid rgba(16, 19, 22, 0.12);
+    color: #101316;
+    padding: 16px var(--pad-x) 62px;
+}
+.frost-bottom-band .tone-muted { color: #55616B; }
+.frost-bottom-band .tone-bright { color: #0E1114; }
+.frost-bottom-band p { color: #262E35; }
+
+/* ==========================================================================
+   PRECISION SPOTLIGHT-BLUR VEIL
+   Smooth large aperture keeping focal detail 100% sharp, blurring the rest!
+   ========================================================================== */
+.spotlight-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 6;
+    pointer-events: none;
+    background: rgba(5, 7, 10, 0.36);
+    backdrop-filter: blur(11px);
+    -webkit-backdrop-filter: blur(11px);
+    opacity: 0;
+    transition: opacity 0.6s var(--ease);
+    mask-image: radial-gradient(
+        ellipse var(--spot-rx, 36vw) var(--spot-ry, 32vh) at var(--spot-x, 56%) var(--spot-y, 52%),
+        transparent 0%,
+        transparent 66%,
+        rgba(0, 0, 0, 0.55) 84%,
+        black 100%
+    );
+    -webkit-mask-image: radial-gradient(
+        ellipse var(--spot-rx, 36vw) var(--spot-ry, 32vh) at var(--spot-x, 56%) var(--spot-y, 52%),
+        transparent 0%,
+        transparent 66%,
+        rgba(0, 0, 0, 0.55) 84%,
+        black 100%
+    );
+}
+.spotlight-veil.is-light-veil {
+    background: rgba(253, 253, 243, 0.38);
+}
+.spotlight-veil.is-on {
+    opacity: 1;
+}
+
+/* Horizontal band blur veil for the Skyline Panorama (sharp full-width frieze!) */
+.skyline-blur-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 6;
+    pointer-events: none;
+    background: rgba(6, 8, 10, 0.42);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    opacity: 0;
+    transition: opacity 0.6s var(--ease);
+    mask-image: linear-gradient(
+        180deg,
+        black 0%,
+        black 14%,
+        transparent 24%,
+        transparent 58%,
+        black 70%,
+        black 100%
+    );
+    -webkit-mask-image: linear-gradient(
+        180deg,
+        black 0%,
+        black 14%,
+        transparent 24%,
+        transparent 58%,
+        black 70%,
+        black 100%
+    );
+}
+.skyline-blur-veil.is-on {
+    opacity: 1;
+}
+
+/* ==========================================================================
+   STICKY TOPBAR + 3-COLOR PROGRESS RAIL
+   ========================================================================== */
+.topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 80;
+    height: 58px;
+    background: rgba(5, 6, 7, 0.76);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--hairline);
+}
+.topbar-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+}
+.brand-tri {
+    display: inline-flex;
+    gap: 4px;
+}
+.brand-tri span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    transition: color 0.2s ease;
+}
+.nav-links a:hover,
+.nav-links a.is-current {
+    color: var(--ink);
+}
+.nav-cta {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border: 1px solid var(--hairline-strong);
+    border-radius: 2px;
+    color: var(--ink);
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+.nav-cta:hover {
+    background: var(--ink);
+    color: #050607;
+}
+.scroll-rail {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    height: 2px;
+    width: 0%;
+    background: linear-gradient(90deg, var(--red) 0%, var(--red) 33%, var(--blue) 33%, var(--blue) 66%, var(--green) 66%, var(--green) 100%);
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   1. FULL-BLEED HERO (NO BUTTONS)
+   ========================================================================== */
+.hero {
+    position: relative;
+    min-height: 92vh;
+    padding-top: 58px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+    background: var(--bg);
+}
+.dither-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.72;
+}
+.hero-map-layer {
+    position: absolute;
+    right: -4vw;
+    top: 32px;
+    width: min(68vw, 960px);
+    height: min(68vw, 960px);
+    pointer-events: none;
+    mask-image: radial-gradient(circle at 58% 48%, black 38%, rgba(0,0,0,0.68) 62%, transparent 84%);
+    -webkit-mask-image: radial-gradient(circle at 58% 48%, black 38%, rgba(0,0,0,0.68) 62%, transparent 84%);
+    will-change: transform;
+}
+.hero-map-layer img {
+    width: 118%;
+    max-width: none;
+    transform: translate(-11%, -7%);
+}
+.hero-vignette {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #050607 0%, #050607 34%, rgba(5,6,7,0.82) 48%, rgba(5,6,7,0.16) 72%, transparent 100%);
+    pointer-events: none;
+}
+.hero-body {
+    position: relative;
+    z-index: 4;
+    padding-top: clamp(90px, 16vh, 180px);
+    padding-bottom: clamp(58px, 9vh, 100px);
+}
+.hero-copy {
+    max-width: 780px;
+}
+.hero-copy .lead {
+    margin-top: 22px;
+}
+
+.spec-strip {
+    position: relative;
+    z-index: 5;
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    background: #06080A;
+}
+.spec-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+.spec-cell {
+    padding: 20px 24px 22px 0;
+    border-right: 1px solid var(--hairline);
+}
+.spec-cell + .spec-cell { padding-left: 24px; }
+.spec-cell:last-child { border-right: none; padding-right: 0; }
+.spec-k { font-size: 12.5px; color: var(--ink-muted); margin-bottom: 4px; }
+.spec-v { font-size: 15px; font-weight: 600; color: var(--ink); }
+
+/* ==========================================================================
+   SHARED FULL-SCREEN STICKY CINEMA TRACKS
+   ========================================================================== */
+.cinema-track {
+    position: relative;
+    width: 100%;
+    border-top: 1px solid var(--hairline);
+}
+.cinema-sticky {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background: var(--bg);
+}
+.cinema-hud {
+    position: absolute;
+    left: var(--pad-x);
+    right: var(--pad-x);
+    bottom: 20px;
+    z-index: 24;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    pointer-events: none;
+}
+.cinema-pills {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    pointer-events: auto;
+}
+.chip-btn {
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    background: rgba(7, 9, 12, 0.74);
+    color: #C7CDD4;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 2px;
+    transition: background 0.22s var(--ease), color 0.22s var(--ease), border-color 0.22s var(--ease);
+}
+.chip-btn:hover { color: #FFFFFF; border-color: rgba(255, 255, 255, 0.45); }
+.chip-btn.is-active { background: #F3F4F6; color: #050607; border-color: #F3F4F6; }
+.hud-status {
+    padding: 8px 14px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background: rgba(7, 9, 12, 0.74);
+    color: #D5DBE0;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 2px;
+}
+
+/* Smooth non-overlapping card handoff */
+.stage-card {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: min(490px, calc(100vw - var(--pad-x) * 2));
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.24s ease, transform 0.32s var(--ease);
+    pointer-events: none;
+}
+.stage-card.is-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.42s var(--ease) 0.16s, transform 0.46s var(--ease) 0.16s;
+}
+.stage-card p {
+    margin-top: 12px;
+    font-size: clamp(14.5px, 1.1vw, 16px);
+    line-height: 1.56;
+}
+
+/* ==========================================================================
+   2. LIVE GRAPHIC VECTOR LINE MORPH: CARTOGRAPHY -> LOBBY 60° SQUARE
+   + TEXT AT BOTTOM OVER FEATHERED FROSTED BLUR
+   ========================================================================== */
+.track-morph {
+    height: 360vh;
+}
+.morph-canvas {
+    position: absolute;
+    inset: 0;
+    background: var(--lobby-bg);
+}
+.morph-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    will-change: opacity;
+}
+.morph-carto {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background: linear-gradient(90deg, #EBF4E3 0%, #F4F7EC 50%, #FDFDF3 100%);
+}
+.morph-carto img {
+    height: calc(100vh - 208px);
+    width: auto;
+    max-width: 100vw;
+    margin-top: 56px;
+    object-fit: contain;
+    mask-image: linear-gradient(90deg, transparent 0%, black 4%, black 96%, transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 4%, black 96%, transparent 100%);
+}
+.morph-lobby-core {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    background: var(--lobby-bg);
+    opacity: 0;
+}
+.morph-lobby-core img {
+    height: calc(100vh - 208px);
+    width: calc(100vh - 208px);
+    max-width: 100vw;
+    margin-top: 56px;
+    object-fit: contain;
+}
+/* Live geometric vector morph overlay sitting cleanly above maps */
+.morph-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 4;
+    pointer-events: none;
+}
+/* Center reticle aligned directly to the exact 60° transfer triangle center */
+.morph-reticle {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+}
+.morph-reticle::before,
+.morph-reticle::after {
+    content: '';
+    position: absolute;
+    background: rgba(16, 19, 22, 0.16);
+}
+.morph-reticle::before { left: var(--cx, 50%); top: 58px; bottom: 0; width: 1px; }
+.morph-reticle::after  { top: var(--cy, 44%); left: 0; right: 0; height: 1px; }
+
+/* Bottom frosted-blur narrative band (moved to bottom as requested!) */
+.morph-bottom-slot {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 14;
+    pointer-events: none;
+}
+.morph-bottom-inner {
+    position: relative;
+    min-height: 112px;
+}
+.morph-bottom-card {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: clamp(18px, 3vw, 48px);
+    align-items: end;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.22s ease, transform 0.3s var(--ease);
+}
+.morph-bottom-card.is-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.42s var(--ease) 0.14s, transform 0.46s var(--ease) 0.14s;
+}
+.morph-bottom-card p {
+    font-size: clamp(14px, 1.1vw, 16px);
+    line-height: 1.55;
+    max-width: 62ch;
+}
+
+.morph-meter {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 7px 14px;
+    background: rgba(7, 9, 12, 0.8);
+    color: #F3F4F6;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(14px);
+    font-size: 12.5px;
+    font-weight: 600;
+}
+.morph-bar {
+    width: 110px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+.morph-bar-fill {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 0%;
+    background: #F3F4F6;
+}
+
+/* ==========================================================================
+   3. CABIN & TUNNEL GLASS: ZERO-SEAM FULL-SCREEN LAYER CROSSFADE
+      + HIGHER ZOOM & BIGGER SPOTLIGHT ON SHELTER INFO
+   ========================================================================== */
+.track-car {
+    height: 360vh;
+}
+.car-sticky {
+    background: #000000;
+}
+/* Each mode is its own full 100vw x 100vh solid layer -> ZERO background seam! */
+.car-layer {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 58px;
+    transition: opacity 0.65s var(--ease);
+}
+.car-layer-dark {
+    background: #000000;
+    z-index: 1;
+    opacity: 1;
+}
+.car-layer-light {
+    background: #FFFFFF;
+    z-index: 2;
+    opacity: 0;
+    pointer-events: none;
+}
+.car-sticky.is-day .car-layer-light {
+    opacity: 1;
+}
+
+.car-zoom-plane {
+    position: relative;
+    width: min(92vh, 94vw);
+    height: min(92vh, 94vw);
+    transform-origin: 50% 50%;
+    transition: transform 0.9s var(--ease);
+    will-change: transform;
+}
+.car-zoom-plane img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* Higher, cleanly centered zoom on Корисна інформація (shelter + blackout + contacts) */
+.car-sticky.is-shelter .car-layer-dark .car-zoom-plane {
+    transform: scale(2.05) translate(-3%, -24%);
+}
+
+.car-overlay-slot {
+    position: absolute;
+    left: var(--pad-x);
+    top: 84px;
+    z-index: 14;
+}
+
+/* ==========================================================================
+   4. LOBBY MAP: EXACT #FDFDF3 BACKGROUND + 5 RICH CHAPTERS + WIDE SPOTLIGHT
+   ========================================================================== */
+.track-lobby {
+    height: 540vh;
+}
+.lobby-sticky {
+    background: var(--lobby-bg);
+}
+.lobby-full-canvas {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 54px;
+    background: var(--lobby-bg);
+}
+.lobby-zoom-plane {
+    position: relative;
+    width: min(94vh, 96vw);
+    height: min(94vh, 96vw);
+    transform-origin: 50% 50%;
+    transition: transform 0.95s var(--ease);
+    will-change: transform;
+}
+.lobby-zoom-plane img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.lobby-overlay-slot {
+    position: absolute;
+    left: var(--pad-x);
+    top: 84px;
+    z-index: 14;
+}
+
+/* ==========================================================================
+   5. ABOVE-DOOR STRIPS: EQUAL PROPORTIONAL HEIGHT, HORIZONTAL SLIDER,
+      NO OVERLAPPING BOX, SEAMLESS ZOOM FROM LINE 3 -> SKYLINE PANORAMA!
+   ========================================================================== */
+.track-doors {
+    height: 660vh;
+}
+.doors-sticky {
+    background: #06080A;
+}
+.doors-aura {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    transition: background 0.8s var(--ease);
+    background: radial-gradient(ellipse 80% 55% at 50% 58%, rgba(211, 44, 51, 0.22), transparent 72%);
+}
+
+/* Clean non-overlapping editorial header strictly ABOVE the strips AND skyline! */
+.doors-header-band {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    z-index: 14;
+    pointer-events: none;
+}
+.doors-head-inner {
+    position: relative;
+    min-height: 118px;
+}
+.doors-head-item {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: clamp(18px, 3vw, 48px);
+    align-items: end;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.22s ease, transform 0.3s var(--ease);
+}
+.doors-head-item.is-active {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.42s var(--ease) 0.14s, transform 0.46s var(--ease) 0.14s;
+}
+.doors-head-item p {
+    font-size: clamp(14.5px, 1.15vw, 16.5px);
+    line-height: 1.56;
+    color: #B2BAC3;
+    max-width: 58ch;
+}
+
+/* Horizontal 3-line slider + instant snappy zoom into Skyline Panorama (NO blur!) */
+.doors-viewport {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    padding-top: 120px;
+    overflow: hidden;
+}
+.doors-slider-track {
+    display: flex;
+    align-items: center;
+    will-change: transform;
+    transition: transform 0.8s var(--ease);
+}
+.door-slide {
+    width: 100vw;
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-inline: clamp(12px, 2vw, 32px);
+}
+.door-slide-strip {
+    /* ALL 3 STRIPS SHARE IDENTICAL PROPORTIONAL HEIGHT + ROUNDED CORNERS! */
+    height: clamp(130px, 14.2vw, 224px);
+    width: auto;
+    max-width: 96vw;
+    background: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+}
+
+/* Slide 3 zooms snappily via CSS transition (scale), while inner ribbon pans smoothly on scroll! */
+.door-slide-ribbon {
+    width: auto;
+    justify-content: flex-start;
+    padding-inline: 0;
+}
+.ribbon-zoom-box {
+    transform-origin: 0% 18%;
+    will-change: transform;
+    transition: transform 0.55s var(--ease);
+}
+.ribbon-pan-track {
+    display: flex;
+    align-items: center;
+    will-change: transform;
+}
+.ribbon-pan-track img {
+    height: clamp(130px, 14.2vw, 224px);
+    width: auto;
+    max-width: none;
+    flex: none;
+    background: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+}
+.ribbon-hzl-tail {
+    margin-left: 16px;
+    opacity: 0;
+    transition: opacity 0.35s var(--ease);
+}
+.doors-sticky.is-skyline .ribbon-hzl-tail {
+    opacity: 1;
+}
+
+/* ==========================================================================
+   6. FULL-BLEED ARCHITECTURAL ENVIRONMENT BANDS
+   ========================================================================== */
+.sec-space {
+    position: relative;
+    border-top: 1px solid var(--hairline);
+    background: var(--bg);
+}
+.env-full-band {
+    position: relative;
+    width: 100%;
+    min-height: 92vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.env-band-lobby {
+    background:
+        linear-gradient(180deg, rgba(255,248,236,0.14) 0%, transparent 24%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.03) 0 1px, transparent 1px 112px),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 76px),
+        linear-gradient(160deg, #2B2F34 0%, #181B1F 55%, #0F1114 100%);
+    padding: clamp(90px, 10vh, 130px) var(--pad-x) 80px;
+}
+.env-lightbox {
+    width: min(74vh, 720px, 92vw);
+    aspect-ratio: 1 / 1;
+    padding: 14px;
+    background: linear-gradient(145deg, #23272C, #0B0D10);
+    box-shadow: 0 40px 96px rgba(0,0,0,0.72), 0 0 60px rgba(255,250,240,0.13);
+    position: relative;
+}
+.env-lightbox img { width: 100%; height: 100%; background: var(--lobby-bg); }
+.sheen {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(125deg, rgba(255,255,255,0.18) 0%, transparent 45%);
+    pointer-events: none;
+}
+
+.env-band-car {
+    border-top: 1px solid var(--hairline);
+    background: linear-gradient(180deg, #DCE2E6 0%, #C4CDD4 52%, #AFB9C2 100%);
+    padding: 40px var(--pad-x) 0;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.env-float-caption {
+    position: absolute;
+    left: var(--pad-x);
+    bottom: 32px;
+    z-index: 10;
+}
+.env-car-wrap {
+    width: min(1220px, 100%);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+}
+.mock-led {
+    height: 7px;
+    width: 68%;
+    margin: 0 auto 20px;
+    background: #FFFFFF;
+    box-shadow: 0 4px 28px rgba(255,255,255,0.95);
+}
+.mock-door-strip {
+    background: #14181C;
+    padding: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.22);
+}
+.mock-door-strip img { width: 100%; background: #FFFFFF; }
+.mock-car-lower {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 0.94fr 1.06fr;
+    gap: 24px;
+    min-height: 460px;
+}
+.mock-doors {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    background: #1F242A;
+    padding: 8px 8px 0;
+}
+.mock-leaf {
+    background: linear-gradient(180deg, #C2CBD2, #99A4AE);
+    padding: 20px 16px 0;
+    display: flex;
+    flex-direction: column;
+}
+.mock-door-glass {
+    height: 255px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #0E1419, #080B0E);
+    border: 5px solid #262C32;
+}
+.mock-door-accent {
+    height: 6px;
+    margin-top: 24px;
+    background: var(--red);
+    transition: background 0.35s ease;
+}
+.mock-window-col { display: flex; flex-direction: column; padding-top: 8px; }
+.mock-window {
+    height: 365px;
+    border-radius: 16px;
+    background: radial-gradient(circle at 35% 30%, #192128, #070A0D 78%);
+    border: 7px solid #262C32;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    position: relative;
+    overflow: hidden;
+}
+.mock-window-sticker {
+    width: min(296px, 82%);
+    aspect-ratio: 1 / 1;
+    padding: 8px;
+    background: rgba(0,0,0,0.88);
+}
+.mock-window-sticker img { width: 100%; height: 100%; }
+.mock-rail {
+    height: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+    background: linear-gradient(180deg, #F5F7F9, #8C97A0 60%, #5E6971);
+}
+.mock-seat {
+    margin-top: auto;
+    height: 92px;
+    background: linear-gradient(180deg, #1E3D52, #112432);
+    border-radius: 12px 12px 0 0;
+}
+.car-line-mini { display: inline-flex; gap: 8px; margin-top: 14px; }
+.car-line-mini button {
+    width: 30px; height: 30px; border-radius: 50%;
+    font-size: 13px; font-weight: 700; color: #FFFFFF;
+    opacity: 0.45; transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.car-line-mini button.is-active,
+.car-line-mini button:hover { opacity: 1; transform: scale(1.08); }
+
+/* ==========================================================================
+   7. DESIGN NOTES ACCORDION
+   ========================================================================== */
+.sec-faq {
+    position: relative;
+    border-top: 1px solid var(--hairline);
+    padding-block: clamp(84px, 9vw, 132px);
+    background: var(--bg);
+}
+.faq-grid {
+    display: grid;
+    grid-template-columns: 0.42fr 0.58fr;
+    gap: clamp(32px, 5vw, 72px);
+    align-items: start;
+}
+.faq-list { border-top: 1px solid var(--hairline); }
+.faq-item { border-bottom: 1px solid var(--hairline); }
+.faq-item summary {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 0;
+    font-size: clamp(16px, 1.35vw, 19px);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    cursor: pointer;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-plus {
+    font-family: ui-monospace, 'Cascadia Mono', monospace;
+    font-size: 20px;
+    color: var(--ink-muted);
+    transition: transform 0.25s var(--ease), color 0.25s ease;
+    flex: none;
+}
+.faq-item[open] .faq-plus { transform: rotate(45deg); color: var(--ink); }
+.faq-ans {
+    padding: 0 36px 22px 0;
+    font-size: 15px;
+    line-height: 1.62;
+    color: #9DA5AE;
+}
+
+/* ==========================================================================
+   8. MONUMENTAL WORDMARK FOOTER (Тимофій Б. / bl.tmf)
+   ========================================================================== */
+.site-footer {
+    position: relative;
+    border-top: 1px solid var(--hairline);
+    background: #040506;
+    overflow: hidden;
+    padding-top: 76px;
+}
+.footer-grid {
+    position: relative;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+    padding-bottom: 60px;
+    border-bottom: 1px solid var(--hairline);
+}
+.f-k { font-size: 12.5px; color: var(--ink-muted); margin-bottom: 8px; }
+.f-v { font-size: 15.5px; font-weight: 600; color: var(--ink); }
+.f-s { font-size: 13.5px; color: #88929C; margin-top: 3px; }
+.f-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.wordmark-stage { position: relative; padding-top: 34px; padding-bottom: 16px; overflow: hidden; }
+.wordmark-text {
+    position: relative;
+    z-index: 3;
+    font-size: clamp(68px, 18.2vw, 256px);
+    font-weight: 800;
+    line-height: 0.84;
+    letter-spacing: -0.055em;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(243,244,246,0.92) 0%, rgba(243,244,246,0.22) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    user-select: none;
+}
+.horizon-tri {
+    position: relative;
+    z-index: 4;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 4px;
+    margin-top: 24px;
+}
+.build-stamp {
+    position: relative;
+    z-index: 4;
+    padding: 18px 0 24px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: ui-monospace, 'Cascadia Mono', monospace;
+    font-size: 12px;
+    color: #8E969F;
+}
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+@media (max-width: 960px) {
+    .nav-links { display: none; }
+    .spec-grid { grid-template-columns: repeat(2, 1fr); }
+    .spec-cell { border-bottom: 1px solid var(--hairline); padding: 16px 14px 16px 0; }
+    .spec-cell + .spec-cell { padding-left: 14px; }
+    .morph-bottom-card,
+    .doors-head-item,
+    .faq-grid,
+    .footer-grid,
+    .mock-car-lower { grid-template-columns: 1fr; }
+    .morph-bottom-inner { min-height: 170px; }
+    .doors-head-inner { min-height: 160px; }
+    .mock-doors { display: none; }
+    .hero-map-layer { width: 120vw; height: 120vw; right: -28vw; top: 56px; opacity: 0.48; }
+    .hud-status { display: none; }
+    .env-float-caption { position: relative; left: 0; bottom: 0; margin-top: 24px; width: 100%; }
+    .env-band-lobby { flex-direction: column; }
+    .topbar-inner { gap: 10px; }
+    .brand { font-size: 13.5px; gap: 8px; }
+    .nav-cta { font-size: 12px; padding: 5px 10px; }
+}
+
+/* Clean Behance Export Mode (?export=1): hides sticky topbar & HUD pills for pure borderless cinema */
+body.is-export .topbar,
+body.is-export .cinema-hud {
+    display: none !important;
+}
+body.is-export .hero { padding-top: 0; min-height: 820px; }
+body.is-export .morph-carto img,
+body.is-export .morph-lobby-core img {
+    margin-top: 8px;
+    height: calc(100vh - 142px);
+}
+body.is-export .frost-bottom-band { padding: 16px var(--pad-x) 22px; }
+body.is-export .car-layer,
+body.is-export .lobby-full-canvas { padding-top: 0; }
+body.is-export .car-overlay-slot,
+body.is-export .lobby-overlay-slot { top: 36px; }
+body.is-export .doors-header-band { top: 34px; }
+body.is-export .doors-viewport { padding-top: 100px; }
+body.is-export::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

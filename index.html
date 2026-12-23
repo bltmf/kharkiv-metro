@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Навігація Харківського метрополітену — Тимофій Б. (bl.tmf)</title>
+    <meta name="description" content="Ініціативний концепт єдиної системи навігації Харківського метрополітену від Тимофія Б. (bl.tmf): картографія, салонні, вестибюльні та наддверні схеми.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="frame topbar-inner">
+            <a class="brand" href="#top">
+                <span class="brand-tri" aria-hidden="true">
+                    <span style="background: var(--red)"></span>
+                    <span style="background: var(--blue)"></span>
+                    <span style="background: var(--green)"></span>
+                </span>
+                Харківське метро
+            </a>
+            <nav class="nav-links" aria-label="Навігація по проєкту">
+                <a href="#morph">Геометрія 60°</a>
+                <a href="#car">Салон і скло</a>
+                <a href="#lobby">Вестибюль</a>
+                <a href="#doors">Над дверима</a>
+                <a href="#space">Середовище</a>
+            </nav>
+            <a class="nav-cta" href="https://www.behance.net/bl-tmf" target="_blank" rel="noopener">be.net/bl-tmf</a>
+        </div>
+        <div class="scroll-rail" id="scrollRail" aria-hidden="true"></div>
+    </header>
+
+    <main id="top">
+
+        <!-- 1. HERO (NO BUTTONS) -->
+        <section class="hero" aria-label="Вступ">
+            <canvas class="dither-canvas" id="heroDither" aria-hidden="true"></canvas>
+            <div class="hero-map-layer" id="heroMapLayer" aria-hidden="true">
+                <img src="assets/map-dark.svg" alt="">
+            </div>
+            <div class="hero-vignette" aria-hidden="true"></div>
+
+            <div class="hero-body">
+                <div class="frame">
+                    <div class="hero-copy">
+                        <h1 class="h-display">
+                            <span class="tone-muted">Нова навігація</span><br>
+                            <span class="tone-bright">Харківського метро.</span>
+                        </h1>
+                        <p class="lead">
+                            Ініціативний концепт єдиної візуальної мови для вестибюлів, салонів і дверей вагонів — 3 лінії, 30 станцій та актуальна географія міста в одній безперервній системі.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPEC BAR -->
+        <div class="spec-strip" aria-label="Ключові параметри проєкту">
+            <div class="frame">
+                <div class="spec-grid">
+                    <div class="spec-cell">
+                        <div class="spec-k">Мережа</div>
+                        <div class="spec-v">3 лінії · 30 станцій</div>
+                    </div>
+                    <div class="spec-cell">
+                        <div class="spec-k">Носії</div>
+                        <div class="spec-v">Карта, салон, вестибюль, двері</div>
+                    </div>
+                    <div class="spec-cell">
+                        <div class="spec-k">Типографіка</div>
+                        <div class="spec-v">Montserrat · UKR / ENG</div>
+                    </div>
+                    <div class="spec-cell">
+                        <div class="spec-k">Дизайн</div>
+                        <div class="spec-v">Тимофій Б. (bl.tmf) · 2026</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. GRAPHIC VECTOR LINE MORPH: CARTOGRAPHY -> LOBBY 60° SQUARE -->
+        <section class="cinema-track track-morph" id="morph" aria-label="Від географії міста до чистої геометрії 60°">
+            <div class="cinema-sticky">
+                <div class="morph-canvas" id="morphCanvas">
+                    <div class="morph-layer morph-carto" id="morphCarto">
+                        <img id="morphCartoImg" src="assets/map-carto.jpg" alt="Картографічна схема Харківського метрополітену з реальним трасуванням ліній">
+                    </div>
+                    <div class="morph-layer morph-lobby-core" id="morphLobbyCore">
+                        <img id="morphLobbyImg" src="assets/map-lobby-core.svg" alt="Квадрат вестибюльної схеми на 60-градусній сітці">
+                    </div>
+                    <div class="morph-reticle" id="morphReticle" aria-hidden="true"></div>
+                    <!-- Live vector morphing metro lines (red, blue, green + transfer rings) -->
+                    <svg class="morph-svg" id="morphSvg" aria-hidden="true">
+                        <path id="morphPathRed" fill="none" stroke="#D32C33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path id="morphPathBlue" fill="none" stroke="#0D79AF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path id="morphPathGreen" fill="none" stroke="#00914D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                        <g id="morphNodes"></g>
+                    </svg>
+                </div>
+
+                <!-- Bottom Frosted-Blur Narrative Band -->
+                <div class="morph-bottom-slot frost-bottom-band">
+                    <div class="frame morph-bottom-inner">
+                        <div class="morph-bottom-card is-active" data-morph-card="0">
+                            <h2 class="h-stage">
+                                <span class="tone-muted">Від географії міста</span><br>
+                                <span class="tone-bright">до чистої геометрії 60°.</span>
+                            </h2>
+                            <p>
+                                Географічний центр Харкова зміщений відносно фактичного центру міста. Через це пересадковий трикутник ліній на всіх стандартних схемах опиняється не по центру й порушує композиційний баланс.
+                            </p>
+                        </div>
+                        <div class="morph-bottom-card" data-morph-card="1">
+                            <h2 class="h-stage">
+                                <span class="tone-muted">60-градусна сітка</span><br>
+                                <span class="tone-bright">повертає вузол у центр.</span>
+                            </h2>
+                            <p>
+                                Саме цю проблему вирішує 60-градусна сітка: під час переходу лінії плавно випрямляються з реального трасування у рівносторонній трикутник пересадок у центрі композиції, зберігаючи впізнавану географію Харкова.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cinema-hud">
+                    <div class="morph-meter">
+                        <span>Картографія</span>
+                        <span class="morph-bar"><span class="morph-bar-fill" id="morphBarFill"></span></span>
+                        <span>Сітка 60°</span>
+                    </div>
+                    <div class="hud-status" id="morphStatus">Реальне трасування · центр зміщено</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. CABIN & TUNNEL GLASS: SEAMLESS FULL-SCREEN LAYER CROSSFADE + SHELTER SPOTLIGHT -->
+        <section class="cinema-track track-car" id="car" aria-label="Схема для салону й темного скла в тунелі">
+            <div class="cinema-sticky car-sticky" id="carSticky">
+                <!-- Full-screen solid #000 dark layer (ZERO edge tone mismatch!) -->
+                <div class="car-layer car-layer-dark">
+                    <div class="car-zoom-plane">
+                        <img src="assets/map-dark.svg" alt="Темна віконна схема Харківського метрополітену">
+                    </div>
+                </div>
+                <!-- Full-screen solid #FFF light layer (ZERO edge tone mismatch!) -->
+                <div class="car-layer car-layer-light">
+                    <div class="car-zoom-plane">
+                        <img src="assets/map-light.svg" alt="Світла салонна схема Харківського метрополітену">
+                    </div>
+                </div>
+
+                <div class="spotlight-veil" id="carVeil" aria-hidden="true"></div>
+
+                <div class="car-overlay-slot">
+                    <div class="frost-panel is-light stage-card is-active" data-car-card="0">
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Денна версія</span><br>
+                            <span class="tone-bright">для панелей салону.</span>
+                        </h2>
+                        <p>
+                            Світлий варіант зберігає чисту 60-градусну геометрію та актуальну топоніміку міста — «Вокзальна», «Левада», «Заводська», «Ярослава Мудрого», «Салтівська».
+                        </p>
+                    </div>
+                    <div class="frost-panel stage-card" data-car-card="1">
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Одна схема для салону</span><br>
+                            <span class="tone-bright">й темного скла в тунелі.</span>
+                        </h2>
+                        <p>
+                            У віконній темній версії кожна гілка має тонку білу обводку, щоб кольори ліній залишались безпомилково контрастними на склі на фоні темного тунелю.
+                        </p>
+                    </div>
+                    <div class="frost-panel stage-card" data-car-card="2">
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Фокус на людяність:</span><br>
+                            <span class="tone-bright">укриття й блекаути.</span>
+                        </h2>
+                        <p>
+                            Прямо на схемі інтегровано чітку пам’ятку для Харкова: укриття під час повітряної тривоги, питна вода, термопоти, підігрів дитячого харчування та зарядка гаджетів.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="cinema-hud">
+                    <div class="cinema-pills">
+                        <button class="chip-btn is-active" type="button" data-car-step="0">Денна салонна</button>
+                        <button class="chip-btn" type="button" data-car-step="1">Віконна темна</button>
+                        <button class="chip-btn" type="button" data-car-step="2">Блок безпеки</button>
+                    </div>
+                    <div class="hud-status" id="carStatus">Режим: денна салонна</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. LOBBY MAP: #FDFDF3 MATCH + 5 CHAPTERS (NO PERSPECTIVE) + WIDE SPOTLIGHTS -->
+        <section class="cinema-track track-lobby" id="lobby" aria-label="Вестибюльна схема">
+            <div class="cinema-sticky lobby-sticky" id="lobbySticky">
+                <div class="lobby-full-canvas">
+                    <div class="lobby-zoom-plane" id="lobbyZoomPlane">
+                        <img src="assets/map-lobby.svg" alt="Вестибюльна схема Харківського метрополітену">
+                    </div>
+                </div>
+                <div class="spotlight-veil is-light-veil" id="lobbyVeil" aria-hidden="true"></div>
+
+                <div class="lobby-overlay-slot">
+                    <div class="frost-panel is-light stage-card is-active" data-lobby-card="0">
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Вестибюльна схема:</span><br>
+                            <span class="tone-bright">інший сценарій читання.</span>
+                        </h2>
+                        <p>
+                            На відміну від лаконічної салонної версії, вестибюльна схема розрахована на спокійне планування поїздки: вона об’єднує карту метро з міським контекстом, наземним транспортом і розширеною довідкою.
+                        </p>
+                    </div>
+                    <div class="frost-panel is-light stage-card" data-lobby-card="1">
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Теплий фон #FDFDF3</span><br>
+                            <span class="tone-bright">замість сліпучого білого.</span>
+                        </h2>
+                        <p>
+                            Для великих вестибюльних стендів із підсвіткою обрано м’який кремово-паперовий відтінок. Він прибирає різкий відблиск на світлових коробах, знижує втому очей і робить насичені кольори ліній ще комфортнішими.
+                        </p>
+                    </div>
+                    <div class="frost-panel is-light stage-card" data-lobby-card="2">
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Міський контекст:</span><br>
+                            <span class="tone-bright">парки, річки та пам’ятки.</span>
+                        </h2>
+                        <p>
+                            На відміну від салонної схеми, тут додано делікатну географічну підкладку — річки Лопань і Харків, Центральний парк, Саржин Яр, Сад Шевченка та знакові будівлі, що допомагають миттєво співвіднести станцію з містом.
+                        </p>
+                    </div>
+                    <div class="frost-panel is-light stage-card" data-lobby-card="3">
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Список станцій:</span><br>
+                            <span class="tone-bright">іконки та наземний транспорт.</span>
+                        </h2>
+                        <p>
+                            Права колонка поєднує два завдання: біля кожної станції винесено маршрути трамваїв і тролейбусів, а також чинні піктограми самого метрополітену — я вважаю їх візуальним рудиментом, але знайшов спосіб охайно вписати їх у довідник у кольорах ліній.
+                        </p>
+                    </div>
+                    <div class="frost-panel is-light stage-card" data-lobby-card="4">
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Нижня панель:</span><br>
+                            <span class="tone-bright">легенда, контакти та QR.</span>
+                        </h2>
+                        <p>
+                            Уся службова навігація згрупована внизу стенду: умовні позначення пересадок, інклюзивності й терміналів, графік роботи 5:30–22:00, контакти метрополітену та QR-код актуального розкладу руху.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="cinema-hud">
+                    <div class="cinema-pills">
+                        <button class="chip-btn is-active" type="button" data-lobby-step="0">Повний кадр</button>
+                        <button class="chip-btn" type="button" data-lobby-step="1">Колір фону</button>
+                        <button class="chip-btn" type="button" data-lobby-step="2">Парки і пам’ятки</button>
+                        <button class="chip-btn" type="button" data-lobby-step="3">Список станцій</button>
+                        <button class="chip-btn" type="button" data-lobby-step="4">Нижня панель</button>
+                    </div>
+                    <div class="hud-status" id="lobbyStatus">Повний масштаб · 100%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. ABOVE-DOOR STRIPS: EQUAL HEIGHT SLIDER + ZOOM INTO SKYLINE PANORAMA (АЛ -> ХЗЛ TO СПОРТИВНА) -->
+        <section class="cinema-track track-doors" id="doors" aria-label="Наддверні схеми у вагонах">
+            <div class="cinema-sticky doors-sticky" id="doorsSticky">
+                <div class="doors-aura" id="doorsAura" aria-hidden="true"></div>
+
+                <!-- Clean editorial header ABOVE the strips (zero overlap with maps!) -->
+                <div class="doors-header-band">
+                    <div class="frame doors-head-inner">
+                        <div class="doors-head-item is-active" data-door-card="0">
+                            <h2 class="h-stage">
+                                <span class="tone-muted">Наддверна навігація:</span><br>
+                                <span class="tone-bright">Холодногірсько-Заводська.</span>
+                            </h2>
+                            <p>
+                                Лінійна схема на білому тлі на всю ширину дверей: 13 станцій, чіткі вертикалі пересадок та номери трамваїв, тролейбусів і вокзалів під кожною зупинкою.
+                            </p>
+                        </div>
+                        <div class="doors-head-item" data-door-card="1">
+                            <h2 class="h-stage">
+                                <span class="tone-muted">Салтівська лінія</span><br>
+                                <span class="tone-bright">у чистому ритмі.</span>
+                            </h2>
+                            <p>
+                                8 станцій від «Салтівської» до «Історичного музею» з миттєво зчитуваними вузлами переходу на Олексіївську та Холодногірсько-Заводську лінії.
+                            </p>
+                        </div>
+                        <div class="doors-head-item" data-door-card="2">
+                            <h2 class="h-stage">
+                                <span class="tone-muted">Олексіївська лінія:</span><br>
+                                <span class="tone-bright">від «Перемоги» до «Метробудівників».</span>
+                            </h2>
+                            <p>
+                                9 станцій із вузлами переходу «Держпром / Університет» і «Метробудівників / Спортивна». Усі три наддверні схеми витримані в єдиній пропорційній висоті.
+                            </p>
+                        </div>
+                        <div class="doors-head-item" data-door-card="3">
+                            <h2 class="h-stage">
+                                <span class="tone-muted">Архітектурні</span><br>
+                                <span class="tone-bright">силуети Харкова.</span>
+                            </h2>
+                            <p>
+                                У верхньому фризі наддверних схем розміщено білі векторні силуети знакових пам’яток міста — від Саржиного Яру та Держпрому до Благовіщенського собору, Будинку зі шпилем і стадіону «Металіст».
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Horizontal 3-line Slider Track + Instant Snappy Zoom into Skyline Panorama (NO blur!) -->
+                <div class="doors-viewport" id="doorsViewport">
+                    <div class="doors-slider-track" id="doorsSliderTrack">
+                        <div class="door-slide">
+                            <img class="door-slide-strip" src="assets/strip-hzl-2.svg" alt="Наддверна схема Холодногірсько-Заводської лінії">
+                        </div>
+                        <div class="door-slide">
+                            <img class="door-slide-strip" src="assets/strip-sl-1.svg" alt="Наддверна схема Салтівської лінії">
+                        </div>
+                        <div class="door-slide door-slide-ribbon" id="doorSlideAl">
+                            <div class="ribbon-zoom-box" id="ribbonZoomBox">
+                                <div class="ribbon-pan-track" id="ribbonPanTrack">
+                                    <img id="panoAlImg" src="assets/strip-al-1.svg" alt="Наддверна схема Олексіївської лінії">
+                                    <img id="panoHzlImg" class="ribbon-hzl-tail" src="assets/strip-hzl-2.svg" alt="Наддверна схема Холодногірсько-Заводської лінії">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cinema-hud">
+                    <div class="cinema-pills">
+                        <button class="chip-btn is-active" type="button" data-door-step="0">Лінія 1 · ХЗЛ</button>
+                        <button class="chip-btn" type="button" data-door-step="1">Лінія 2 · Салтівська</button>
+                        <button class="chip-btn" type="button" data-door-step="2">Лінія 3 · Олексіївська</button>
+                        <button class="chip-btn" type="button" data-door-step="3">Силуети Харкова</button>
+                    </div>
+                    <div class="hud-status" id="doorsStatus">Лінія 1 · Холодногірсько-Заводська</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. FULL-BLEED ARCHITECTURAL ENVIRONMENT BANDS -->
+        <section class="sec-space" id="space" aria-label="У просторі станцій і вагонів">
+            <div class="env-full-band env-band-lobby">
+                <div class="env-lightbox">
+                    <img src="assets/map-lobby.svg" loading="lazy" alt="Вестибюльна схема у світловому коробі">
+                    <div class="sheen" aria-hidden="true"></div>
+                </div>
+                <div class="frost-panel env-float-caption">
+                    <h2 class="h-stage" style="font-size: clamp(22px, 2.2vw, 32px);">
+                        <span class="tone-muted">У просторі станції:</span><br>
+                        <span class="tone-bright">світловий короб вестибюля.</span>
+                    </h2>
+                    <p style="margin-top:10px; font-size:15px; color:#B4BBC3;">
+                        Квадратний формат 1:1 на теплому фоні працює як спокійний центр орієнтації перед спуском на платформу.
+                    </p>
+                </div>
+            </div>
+
+            <div class="env-full-band env-band-car">
+                <div class="env-car-wrap">
+                    <div class="mock-led" aria-hidden="true"></div>
+                    <div class="mock-door-strip">
+                        <img id="mockStripImg" src="assets/strip-hzl-2.svg" loading="lazy" alt="Наддверна схема у вагоні метро">
+                    </div>
+                    <div class="mock-car-lower">
+                        <div class="mock-doors" aria-hidden="true">
+                            <div class="mock-leaf">
+                                <div class="mock-door-glass"></div>
+                                <div class="mock-door-accent"></div>
+                            </div>
+                            <div class="mock-leaf">
+                                <div class="mock-door-glass"></div>
+                                <div class="mock-door-accent"></div>
+                            </div>
+                        </div>
+                        <div class="mock-window-col">
+                            <div class="mock-window">
+                                <div class="mock-window-sticker">
+                                    <img src="assets/map-dark.svg" loading="lazy" alt="Темна віконна схема на склі вагона">
+                                </div>
+                                <div class="sheen" aria-hidden="true"></div>
+                            </div>
+                            <div class="mock-rail" aria-hidden="true"></div>
+                            <div class="mock-seat" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="frost-panel env-float-caption">
+                    <h2 class="h-stage" style="font-size: clamp(22px, 2.2vw, 32px);">
+                        <span class="tone-muted">У салоні поїзда:</span><br>
+                        <span class="tone-bright">двері та темне вікно.</span>
+                    </h2>
+                    <p style="margin-top:8px; font-size:14.5px; color:#B4BBC3;">
+                        Перемкни гілку, щоб приміряти наддверну схему у вагоні:
+                    </p>
+                    <div class="car-line-mini" aria-label="Вибір лінії у вагоні">
+                        <button class="is-active" type="button" data-mock-line="hzl" style="background:var(--red)" title="Холодногірсько-Заводська">1</button>
+                        <button type="button" data-mock-line="sl" style="background:var(--blue)" title="Салтівська">2</button>
+                        <button type="button" data-mock-line="al" style="background:var(--green-dark)" title="Олексіївська">3</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. DESIGN RATIONALE ACCORDION -->
+        <section class="sec-faq" id="notes">
+            <div class="frame">
+                <div class="faq-grid">
+                    <div>
+                        <h2 class="h-stage">
+                            <span class="tone-muted">Логіка рішень</span><br>
+                            <span class="tone-bright">у деталях.</span>
+                        </h2>
+                        <p class="lead" style="margin-top:16px;">
+                            Короткі відповіді про геометрію 60°, теплий фон вестибюля, піктограми метрополітену та адаптацію під Харків.
+                        </p>
+                    </div>
+                    <div class="faq-list">
+                        <details class="faq-item" open>
+                            <summary>Чому на стандартних схемах центр пересадок зміщений і як це вирішує сітка 60°? <span class="faq-plus">+</span></summary>
+                            <p class="faq-ans">Географічний центр Харкова не збігається з фактичним центром міста, де сходяться три лінії метро. 60-градусна сітка вирівнює гілки навколо рівностороннього трикутника пересадок і повертає його в композиційний центр схеми.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>Звідки взялись іконки станцій у списку вестибюльної схеми? <span class="faq-plus">+</span></summary>
+                            <p class="faq-ans">Це чинні піктограми самого Харківського метрополітену. Хоча візуально вони є рудиментом, у цій системі вони впорядковані в правому списку станцій у кольорах ліній поруч із номерами трамваїв і тролейбусів.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>Чому для вестибюльної схеми обрано теплий фон #FDFDF3 замість чистого білого? <span class="faq-plus">+</span></summary>
+                            <p class="faq-ans">Світлові короби у вестибюлях сильно підсвічуються зсередини. Теплий кремовий фон прибирає сліпучий білий відблиск, робить читання спокійнішим і дозволяє м’якій підкладці парків і пам’яток не сперечатися з лініями метро.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>Чому на салонних схемах інтегровано блок про тривоги й блекаути? <span class="faq-plus">+</span></summary>
+                            <p class="faq-ans">Для Харкова метро — це щоденне надійне укриття. Пам’ятка про укриття на станціях, питну воду, термопоти, підігрів дитячого харчування та підзарядку гаджетів робить навігацію по-справжньому корисною для містян.</p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 8. MONUMENTAL WORDMARK FOOTER -->
+    <footer class="site-footer">
+        <canvas class="dither-canvas" id="footerDither" aria-hidden="true"></canvas>
+        <div class="frame">
+            <div class="footer-grid">
+                <div>
+                    <div class="f-k">Автор концепту</div>
+                    <div class="f-v">Тимофій Б. (bl.tmf)</div>
+                    <div class="f-s">Графічний і бренд-дизайнер · 8 років досвіду</div>
+                </div>
+                <div>
+                    <div class="f-k">Інструменти</div>
+                    <div class="f-v">Adobe Illustrator · Photoshop</div>
+                    <div class="f-s">Figma · Montserrat</div>
+                </div>
+                <div>
+                    <div class="f-k">Портфоліо</div>
+                    <div class="f-v"><a class="f-link" href="https://www.behance.net/bl-tmf" target="_blank" rel="noopener">behance.net/bl-tmf</a></div>
+                    <div class="f-s">be.net/bl-tmf</div>
+                </div>
+                <div>
+                    <div class="f-k">Зв’язок</div>
+                    <div class="f-v"><a class="f-link" href="https://www.instagram.com/bl.tmf/" target="_blank" rel="noopener">@bl.tmf</a></div>
+                    <div class="f-s">Харків, Україна · 2026</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="wordmark-stage">
+            <div class="wordmark-text" aria-hidden="true">ХАРКІВ</div>
+        </div>
+
+        <div class="horizon-tri" aria-hidden="true">
+            <span style="background:var(--red)"></span>
+            <span style="background:var(--blue)"></span>
+            <span style="background:var(--green)"></span>
+        </div>
+
+        <div class="frame build-stamp">
+            <span>ХАРКІВСЬКИЙ МЕТРОПОЛІТЕН · ІНІЦІАТИВНИЙ КОНЦЕПТ НАВІГАЦІЇ · ТИМОФІЙ Б. (BL.TMF)</span>
+            <span>3 ЛІНІЇ · 30 СТАНЦІЙ · 2026</span>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

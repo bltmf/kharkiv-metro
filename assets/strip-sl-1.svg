@@ -1,0 +1,1310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_6_line" data-name="6_line" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1051.68 249.56">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: .02em;
+      }
+
+      .cls-2 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-3 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-4 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-5 {
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        letter-spacing: .01em;
+      }
+
+      .cls-7 {
+        letter-spacing: 0em;
+      }
+
+      .cls-8 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-9 {
+        letter-spacing: 0em;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+
+      .cls-11 {
+        letter-spacing: 0em;
+      }
+
+      .cls-12 {
+        letter-spacing: 0em;
+      }
+
+      .cls-13 {
+        letter-spacing: .03em;
+      }
+
+      .cls-14 {
+        letter-spacing: .02em;
+      }
+
+      .cls-15 {
+        letter-spacing: 0em;
+      }
+
+      .cls-16 {
+        letter-spacing: 0em;
+      }
+
+      .cls-17 {
+        letter-spacing: 0em;
+      }
+
+      .cls-18 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-19 {
+        letter-spacing: 0em;
+      }
+
+      .cls-20 {
+        letter-spacing: .02em;
+      }
+
+      .cls-21 {
+        letter-spacing: 0em;
+      }
+
+      .cls-22 {
+        letter-spacing: .03em;
+      }
+
+      .cls-23 {
+        fill: url(#_Безымянный_градиент_25-5);
+      }
+
+      .cls-24 {
+        letter-spacing: 0em;
+      }
+
+      .cls-25 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-26 {
+        letter-spacing: .02em;
+      }
+
+      .cls-27 {
+        letter-spacing: 0em;
+      }
+
+      .cls-28 {
+        letter-spacing: 0em;
+      }
+
+      .cls-29 {
+        fill: url(#_Безымянный_градиент_25-4);
+      }
+
+      .cls-30 {
+        letter-spacing: 0em;
+      }
+
+      .cls-31 {
+        letter-spacing: .02em;
+      }
+
+      .cls-32 {
+        letter-spacing: 0em;
+      }
+
+      .cls-33 {
+        letter-spacing: .01em;
+      }
+
+      .cls-34 {
+        fill: #999;
+        font-size: 3px;
+      }
+
+      .cls-35 {
+        letter-spacing: 0em;
+      }
+
+      .cls-36 {
+        letter-spacing: 0em;
+      }
+
+      .cls-37 {
+        letter-spacing: 0em;
+      }
+
+      .cls-38 {
+        letter-spacing: 0em;
+      }
+
+      .cls-39 {
+        letter-spacing: 0em;
+      }
+
+      .cls-40 {
+        letter-spacing: .05em;
+      }
+
+      .cls-41 {
+        letter-spacing: .01em;
+      }
+
+      .cls-42 {
+        letter-spacing: 0em;
+      }
+
+      .cls-43 {
+        letter-spacing: .03em;
+      }
+
+      .cls-44 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-45 {
+        letter-spacing: 0em;
+      }
+
+      .cls-46 {
+        letter-spacing: .02em;
+      }
+
+      .cls-47 {
+        letter-spacing: 0em;
+      }
+
+      .cls-48 {
+        letter-spacing: 0em;
+      }
+
+      .cls-49 {
+        letter-spacing: 0em;
+      }
+
+      .cls-50 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-51 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-52 {
+        letter-spacing: 0em;
+      }
+
+      .cls-53 {
+        letter-spacing: 0em;
+      }
+
+      .cls-54 {
+        fill: #d32c33;
+      }
+
+      .cls-55 {
+        letter-spacing: 0em;
+      }
+
+      .cls-56 {
+        letter-spacing: 0em;
+      }
+
+      .cls-57 {
+        letter-spacing: 0em;
+      }
+
+      .cls-58, .cls-59, .cls-60, .cls-61, .cls-62, .cls-63, .cls-64 {
+        font-family: Montserrat-SemiBold, Montserrat;
+        font-weight: 600;
+      }
+
+      .cls-65 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-66 {
+        letter-spacing: .06em;
+      }
+
+      .cls-67 {
+        letter-spacing: 0em;
+      }
+
+      .cls-68 {
+        fill: url(#_Новый_образец_градиента_6);
+      }
+
+      .cls-69 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-70 {
+        letter-spacing: 0em;
+      }
+
+      .cls-71 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-72 {
+        fill: #fff;
+      }
+
+      .cls-73 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-74 {
+        mask: url(#mask);
+      }
+
+      .cls-75, .cls-76 {
+        fill: #628fa4;
+      }
+
+      .cls-75, .cls-76, .cls-77 {
+        font-family: Montserrat-Medium, Montserrat;
+        font-weight: 500;
+      }
+
+      .cls-75, .cls-59, .cls-61, .cls-63 {
+        font-size: 8px;
+      }
+
+      .cls-78 {
+        letter-spacing: 0em;
+      }
+
+      .cls-79 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-80 {
+        letter-spacing: 0em;
+      }
+
+      .cls-81 {
+        opacity: .25;
+      }
+
+      .cls-82 {
+        letter-spacing: 0em;
+      }
+
+      .cls-83 {
+        letter-spacing: 0em;
+      }
+
+      .cls-84 {
+        letter-spacing: .04em;
+      }
+
+      .cls-76 {
+        font-size: 10px;
+      }
+
+      .cls-59, .cls-85 {
+        fill: #c1272d;
+      }
+
+      .cls-59, .cls-86 {
+        letter-spacing: 0em;
+      }
+
+      .cls-87 {
+        letter-spacing: 0em;
+      }
+
+      .cls-88 {
+        letter-spacing: 0em;
+      }
+
+      .cls-89 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-77, .cls-90 {
+        fill: #8fa7b3;
+      }
+
+      .cls-91, .cls-60 {
+        fill: #0d79af;
+      }
+
+      .cls-92 {
+        letter-spacing: 0em;
+      }
+
+      .cls-93 {
+        letter-spacing: .01em;
+      }
+
+      .cls-94 {
+        letter-spacing: .03em;
+      }
+
+      .cls-95 {
+        letter-spacing: 0em;
+      }
+
+      .cls-96 {
+        letter-spacing: 0em;
+      }
+
+      .cls-97 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-98 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-99 {
+        letter-spacing: 0em;
+      }
+
+      .cls-100 {
+        letter-spacing: .02em;
+      }
+
+      .cls-101 {
+        letter-spacing: 0em;
+      }
+
+      .cls-102 {
+        fill: url(#_Безымянный_градиент_25-3);
+      }
+
+      .cls-103 {
+        letter-spacing: 0em;
+      }
+
+      .cls-104 {
+        letter-spacing: 0em;
+      }
+
+      .cls-105 {
+        letter-spacing: 0em;
+      }
+
+      .cls-106 {
+        letter-spacing: 0em;
+      }
+
+      .cls-107 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-108 {
+        letter-spacing: .01em;
+      }
+
+      .cls-109 {
+        letter-spacing: 0em;
+      }
+
+      .cls-85, .cls-110 {
+        fill-rule: evenodd;
+      }
+
+      .cls-111 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-112 {
+        letter-spacing: 0em;
+      }
+
+      .cls-113 {
+        letter-spacing: 0em;
+      }
+
+      .cls-114 {
+        letter-spacing: 0em;
+      }
+
+      .cls-115 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-116 {
+        letter-spacing: .01em;
+      }
+
+      .cls-117 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-118 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-110, .cls-61, .cls-63 {
+        fill: #386b94;
+      }
+
+      .cls-119 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-120 {
+        letter-spacing: 0em;
+      }
+
+      .cls-121 {
+        letter-spacing: 0em;
+      }
+
+      .cls-122 {
+        letter-spacing: .03em;
+      }
+
+      .cls-123 {
+        letter-spacing: 0em;
+      }
+
+      .cls-124 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-125 {
+        letter-spacing: 0em;
+      }
+
+      .cls-126 {
+        letter-spacing: 0em;
+      }
+
+      .cls-127 {
+        letter-spacing: 0em;
+      }
+
+      .cls-128 {
+        letter-spacing: .02em;
+      }
+
+      .cls-129, .cls-130 {
+        fill: #406678;
+      }
+
+      .cls-131 {
+        letter-spacing: .01em;
+      }
+
+      .cls-132 {
+        font-size: 7px;
+      }
+
+      .cls-60, .cls-62 {
+        font-size: 16px;
+      }
+
+      .cls-133 {
+        letter-spacing: 0em;
+      }
+
+      .cls-134 {
+        letter-spacing: .03em;
+      }
+
+      .cls-135 {
+        letter-spacing: 0em;
+      }
+
+      .cls-136 {
+        letter-spacing: .02em;
+      }
+
+      .cls-137 {
+        letter-spacing: 0em;
+      }
+
+      .cls-138 {
+        letter-spacing: .04em;
+      }
+
+      .cls-139 {
+        letter-spacing: 0em;
+      }
+
+      .cls-140 {
+        letter-spacing: 0em;
+      }
+
+      .cls-141 {
+        letter-spacing: .02em;
+      }
+
+      .cls-142 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-143 {
+        letter-spacing: 0em;
+      }
+
+      .cls-144 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-145 {
+        letter-spacing: 0em;
+      }
+
+      .cls-146 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-147 {
+        letter-spacing: 0em;
+      }
+
+      .cls-148 {
+        letter-spacing: 0em;
+      }
+
+      .cls-149 {
+        letter-spacing: .07em;
+      }
+
+      .cls-150 {
+        letter-spacing: 0em;
+      }
+
+      .cls-151 {
+        letter-spacing: 0em;
+      }
+
+      .cls-152 {
+        letter-spacing: 0em;
+      }
+
+      .cls-153 {
+        fill: url(#_Безымянный_градиент_153);
+      }
+
+      .cls-154 {
+        letter-spacing: 0em;
+      }
+
+      .cls-155 {
+        letter-spacing: .05em;
+      }
+
+      .cls-156 {
+        letter-spacing: 0em;
+      }
+
+      .cls-157 {
+        letter-spacing: 0em;
+      }
+
+      .cls-158 {
+        letter-spacing: .01em;
+      }
+
+      .cls-159 {
+        letter-spacing: 0em;
+      }
+
+      .cls-160 {
+        letter-spacing: 0em;
+      }
+
+      .cls-161 {
+        letter-spacing: 0em;
+      }
+
+      .cls-162 {
+        letter-spacing: 0em;
+      }
+
+      .cls-163 {
+        letter-spacing: .02em;
+      }
+
+      .cls-164 {
+        letter-spacing: .03em;
+      }
+
+      .cls-165 {
+        letter-spacing: 0em;
+      }
+
+      .cls-166 {
+        letter-spacing: .01em;
+      }
+
+      .cls-167 {
+        letter-spacing: .07em;
+      }
+
+      .cls-168 {
+        letter-spacing: .02em;
+      }
+
+      .cls-169 {
+        letter-spacing: 0em;
+      }
+
+      .cls-170 {
+        letter-spacing: .04em;
+      }
+
+      .cls-171 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-172 {
+        letter-spacing: 0em;
+      }
+
+      .cls-173 {
+        letter-spacing: .05em;
+      }
+
+      .cls-174 {
+        letter-spacing: .02em;
+      }
+
+      .cls-175 {
+        letter-spacing: .02em;
+      }
+
+      .cls-176 {
+        letter-spacing: 0em;
+      }
+
+      .cls-177 {
+        letter-spacing: 0em;
+      }
+
+      .cls-130 {
+        font-size: 5px;
+      }
+
+      .cls-178 {
+        letter-spacing: 0em;
+      }
+
+      .cls-179 {
+        letter-spacing: 0em;
+      }
+
+      .cls-180 {
+        letter-spacing: .01em;
+      }
+
+      .cls-181 {
+        letter-spacing: 0em;
+      }
+
+      .cls-182 {
+        letter-spacing: 0em;
+      }
+
+      .cls-183 {
+        letter-spacing: 0em;
+      }
+
+      .cls-184 {
+        letter-spacing: 0em;
+      }
+
+      .cls-185 {
+        letter-spacing: .01em;
+      }
+
+      .cls-186 {
+        letter-spacing: .03em;
+      }
+
+      .cls-187 {
+        letter-spacing: .02em;
+      }
+
+      .cls-188 {
+        letter-spacing: .02em;
+      }
+
+      .cls-189, .cls-63 {
+        letter-spacing: 0em;
+      }
+
+      .cls-190 {
+        letter-spacing: 0em;
+      }
+
+      .cls-191 {
+        letter-spacing: .01em;
+      }
+
+      .cls-192 {
+        letter-spacing: 0em;
+      }
+
+      .cls-193 {
+        letter-spacing: .01em;
+      }
+
+      .cls-194 {
+        letter-spacing: 0em;
+      }
+
+      .cls-195 {
+        letter-spacing: 0em;
+      }
+
+      .cls-196 {
+        letter-spacing: 0em;
+      }
+
+      .cls-197 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-198 {
+        letter-spacing: 0em;
+      }
+
+      .cls-199 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-200 {
+        letter-spacing: .03em;
+      }
+
+      .cls-201 {
+        letter-spacing: .02em;
+      }
+
+      .cls-202 {
+        letter-spacing: .01em;
+      }
+
+      .cls-203 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-204 {
+        letter-spacing: 0em;
+      }
+
+      .cls-205 {
+        letter-spacing: 0em;
+      }
+
+      .cls-206 {
+        letter-spacing: .02em;
+      }
+
+      .cls-207 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-208 {
+        letter-spacing: .04em;
+      }
+
+      .cls-209 {
+        letter-spacing: .02em;
+      }
+
+      .cls-210 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-211 {
+        letter-spacing: 0em;
+      }
+
+      .cls-212 {
+        letter-spacing: 0em;
+      }
+
+      .cls-213 {
+        letter-spacing: 0em;
+      }
+
+      .cls-214 {
+        letter-spacing: 0em;
+      }
+
+      .cls-215 {
+        letter-spacing: .02em;
+      }
+
+      .cls-216 {
+        letter-spacing: 0em;
+      }
+
+      .cls-217 {
+        letter-spacing: .05em;
+      }
+
+      .cls-218 {
+        letter-spacing: 0em;
+      }
+
+      .cls-219 {
+        letter-spacing: .01em;
+      }
+
+      .cls-220 {
+        letter-spacing: .03em;
+      }
+
+      .cls-221 {
+        letter-spacing: 0em;
+      }
+
+      .cls-222 {
+        letter-spacing: 0em;
+      }
+
+      .cls-223 {
+        letter-spacing: 0em;
+      }
+
+      .cls-224 {
+        fill: url(#_Безымянный_градиент_25);
+      }
+
+      .cls-225 {
+        letter-spacing: .01em;
+      }
+
+      .cls-226 {
+        letter-spacing: 0em;
+      }
+
+      .cls-227 {
+        letter-spacing: 0em;
+      }
+
+      .cls-228 {
+        letter-spacing: .03em;
+      }
+
+      .cls-229 {
+        letter-spacing: .01em;
+      }
+
+      .cls-230 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-231 {
+        letter-spacing: -.04em;
+      }
+
+      .cls-232 {
+        letter-spacing: .01em;
+      }
+
+      .cls-233 {
+        letter-spacing: .01em;
+      }
+
+      .cls-234 {
+        letter-spacing: 0em;
+      }
+
+      .cls-235 {
+        letter-spacing: 0em;
+      }
+
+      .cls-236 {
+        letter-spacing: .03em;
+      }
+
+      .cls-237 {
+        letter-spacing: .02em;
+      }
+
+      .cls-238 {
+        letter-spacing: 0em;
+      }
+
+      .cls-239 {
+        letter-spacing: 0em;
+      }
+
+      .cls-240 {
+        letter-spacing: .03em;
+      }
+
+      .cls-241 {
+        letter-spacing: 0em;
+      }
+
+      .cls-242 {
+        letter-spacing: 0em;
+      }
+
+      .cls-243 {
+        letter-spacing: .03em;
+      }
+
+      .cls-244 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-245 {
+        letter-spacing: 0em;
+      }
+
+      .cls-246 {
+        letter-spacing: 0em;
+      }
+
+      .cls-247 {
+        letter-spacing: 0em;
+      }
+
+      .cls-248 {
+        letter-spacing: 0em;
+      }
+
+      .cls-249 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-250 {
+        filter: url(#luminosity-invert);
+      }
+
+      .cls-251 {
+        fill: #e6f1f6;
+      }
+
+      .cls-252 {
+        letter-spacing: 0em;
+      }
+
+      .cls-253 {
+        letter-spacing: 0em;
+      }
+
+      .cls-254 {
+        letter-spacing: 0em;
+      }
+
+      .cls-255 {
+        letter-spacing: 0em;
+      }
+
+      .cls-256 {
+        letter-spacing: 0em;
+      }
+
+      .cls-257 {
+        letter-spacing: .03em;
+      }
+
+      .cls-258 {
+        letter-spacing: .01em;
+      }
+
+      .cls-259 {
+        letter-spacing: 0em;
+      }
+
+      .cls-260 {
+        letter-spacing: 0em;
+      }
+
+      .cls-261 {
+        letter-spacing: 0em;
+      }
+
+      .cls-262 {
+        letter-spacing: 0em;
+      }
+
+      .cls-263 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-264 {
+        font-size: 4px;
+      }
+
+      .cls-265 {
+        fill: url(#_Новый_образец_градиента_10);
+      }
+
+      .cls-266 {
+        letter-spacing: 0em;
+      }
+
+      .cls-267 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-268 {
+        fill: #00914d;
+      }
+
+      .cls-269 {
+        letter-spacing: .02em;
+      }
+
+      .cls-270 {
+        letter-spacing: 0em;
+      }
+
+      .cls-271 {
+        letter-spacing: .04em;
+      }
+
+      .cls-272 {
+        letter-spacing: .05em;
+      }
+
+      .cls-273 {
+        letter-spacing: 0em;
+      }
+
+      .cls-274 {
+        letter-spacing: .02em;
+      }
+
+      .cls-275 {
+        fill: url(#_Безымянный_градиент_25-2);
+      }
+
+      .cls-64 {
+        font-size: 14px;
+      }
+
+      .cls-276 {
+        letter-spacing: 0em;
+      }
+
+      .cls-277 {
+        letter-spacing: 0em;
+      }
+
+      .cls-278 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-279 {
+        letter-spacing: 0em;
+      }
+
+      .cls-280 {
+        letter-spacing: .05em;
+      }
+    </style>
+    <linearGradient id="_Безымянный_градиент_153" data-name="Безымянный градиент 153" x1="1467.79" y1="-490.15" x2="1467.79" y2="-514.15" gradientTransform="translate(-709.59 665.72)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00914d"/>
+      <stop offset=".5" stop-color="#006837"/>
+      <stop offset="1" stop-color="#00914d"/>
+    </linearGradient>
+    <linearGradient id="_Новый_образец_градиента_10" data-name="Новый образец градиента 10" x1="1616.58" y1="-490.15" x2="1616.58" y2="-514.15" gradientTransform="translate(-709.59 665.72)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d32c33"/>
+      <stop offset=".35" stop-color="#90221e"/>
+      <stop offset=".65" stop-color="#90221e"/>
+      <stop offset="1" stop-color="#d32c33"/>
+    </linearGradient>
+    <linearGradient id="_Новый_образец_градиента_6" data-name="Новый образец градиента 6" x1="4553.84" y1="5251.54" x2="4553.84" y2="5263.54" gradientTransform="translate(-5207.68 4717.41) rotate(-90)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f5479"/>
+      <stop offset="1" stop-color="#0d79af"/>
+    </linearGradient>
+    <linearGradient id="_Безымянный_градиент_25" data-name="Безымянный градиент 25" x1="5812.69" y1="23475.98" x2="5812.69" y2="23451.98" gradientTransform="translate(23619.78 -5649.13) rotate(90)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d79af"/>
+      <stop offset=".5" stop-color="#0f5479"/>
+      <stop offset="1" stop-color="#0d79af"/>
+    </linearGradient>
+    <filter id="luminosity-invert" x="-2.46" y="-2.16" width="1057" height="77" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask" x="-2.46" y="-2.16" width="1057" height="77" maskUnits="userSpaceOnUse">
+      <g class="cls-250">
+        <image width="1057" height="77" transform="translate(-2.46 -2.16)" xlink:href="data:image/png;base64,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"/>
+      </g>
+    </mask>
+    <linearGradient id="_Безымянный_градиент_25-2" data-name="Безымянный градиент 25" y1="23348.51" y2="23324.51" xlink:href="#_Безымянный_градиент_25"/>
+    <linearGradient id="_Безымянный_градиент_25-3" data-name="Безымянный градиент 25" y1="23226.96" y2="23202.96" xlink:href="#_Безымянный_градиент_25"/>
+    <linearGradient id="_Безымянный_градиент_25-4" data-name="Безымянный градиент 25" y1="23078.18" y2="23054.18" xlink:href="#_Безымянный_градиент_25"/>
+    <linearGradient id="_Безымянный_градиент_25-5" data-name="Безымянный градиент 25" y1="22985.46" y2="22961.46" xlink:href="#_Безымянный_градиент_25"/>
+  </defs>
+  <rect class="cls-268" x="754.21" y="72" width="8" height="177.56"/>
+  <rect class="cls-153" x="754.21" y="151.56" width="8" height="24"/>
+  <rect class="cls-54" x="902.99" y="72" width="8" height="177.56"/>
+  <rect class="cls-265" x="902.99" y="151.56" width="8" height="24"/>
+  <rect class="cls-91" x="43.87" y="159.56" width="888.13" height="8"/>
+  <text transform="translate(923.49 111.57)"><tspan class="cls-76"><tspan class="cls-114" x="0" y="0">Is</tspan><tspan class="cls-71" x="8.26" y="0">t</tspan><tspan class="cls-56" x="12.07" y="0">o</tspan><tspan class="cls-255" x="18.42" y="0">r</tspan><tspan class="cls-123" x="22.46" y="0">y</tspan><tspan class="cls-223" x="29.26" y="0">c</tspan><tspan class="cls-176" x="34.93" y="0">h</tspan><tspan class="cls-230" x="41.65" y="0">n</tspan><tspan class="cls-4" x="48.35" y="0">i</tspan><tspan class="cls-169" x="51.04" y="0">y </tspan><tspan class="cls-221" x="60.5" y="0">M</tspan><tspan class="cls-146" x="69.98" y="0">u</tspan><tspan class="cls-278" x="76.6" y="0">z</tspan><tspan class="cls-179" x="81.63" y="0">e</tspan><tspan x="87.71" y="0">y</tspan></tspan><tspan class="cls-62"><tspan class="cls-266" x="0" y="16">І</tspan><tspan class="cls-122" x="5.11" y="16">с</tspan><tspan class="cls-172" x="14.82" y="16">т</tspan><tspan class="cls-192" x="23.07" y="16">о</tspan><tspan class="cls-273" x="33.36" y="16">р</tspan><tspan class="cls-35" x="44.44" y="16">и</tspan><tspan class="cls-140" x="55.22" y="16">ч</tspan><tspan class="cls-125" x="65.03" y="16">н</tspan><tspan class="cls-143" x="75.99" y="16">и</tspan><tspan x="86.74" y="16">й</tspan></tspan><tspan class="cls-62"><tspan class="cls-98" x="0" y="32">м</tspan><tspan class="cls-212" x="12.73" y="32">уз</tspan><tspan class="cls-9" x="32.44" y="32">е</tspan><tspan x="42.49" y="32">й</tspan></tspan></text>
+  <text transform="translate(271.78 111.57)"><tspan class="cls-76"><tspan class="cls-157" x="0" y="0">A</tspan><tspan class="cls-51" x="7.9" y="0">k</tspan><tspan class="cls-123" x="13.89" y="0">a</tspan><tspan class="cls-42" x="20.74" y="0">d</tspan><tspan class="cls-137" x="27.56" y="0">e</tspan><tspan class="cls-171" x="33.66" y="0">m</tspan><tspan class="cls-235" x="44.12" y="0">i</tspan><tspan class="cls-267" x="46.82" y="0">k</tspan><tspan class="cls-42" x="52.81" y="0">a </tspan><tspan class="cls-105" x="62.32" y="0">P</tspan><tspan class="cls-159" x="69.51" y="0">av</tspan><tspan class="cls-92" x="82.09" y="0">l</tspan><tspan class="cls-176" x="85.34" y="0">o</tspan><tspan class="cls-222" x="91.6" y="0">v</tspan><tspan x="97.14" y="0">a</tspan></tspan><tspan class="cls-62"><tspan class="cls-30" x="0" y="16">А</tspan><tspan class="cls-199" x="12.61" y="16">к</tspan><tspan class="cls-190" x="22.28" y="16">а</tspan><tspan class="cls-126" x="33.3" y="16">д</tspan><tspan class="cls-244" x="44.14" y="16">е</tspan><tspan class="cls-181" x="54.17" y="16">м</tspan><tspan class="cls-198" x="66.91" y="16">i</tspan><tspan class="cls-199" x="71.39" y="16">к</tspan><tspan x="81.07" y="16">а</tspan></tspan><tspan class="cls-62"><tspan class="cls-49" x="0" y="32">Па</tspan><tspan class="cls-180" x="23.84" y="32">в</tspan><tspan class="cls-35" x="33.93" y="32">ло</tspan><tspan class="cls-17" x="54.66" y="32">в</tspan><tspan x="64.59" y="32">а</tspan></tspan></text>
+  <text transform="translate(144.3 127.56)"><tspan class="cls-76"><tspan class="cls-53" x="0" y="0">S</tspan><tspan class="cls-118" x="6.3" y="0">t</tspan><tspan class="cls-169" x="10.07" y="0">ud</tspan><tspan class="cls-19" x="23.66" y="0">e</tspan><tspan class="cls-152" x="29.75" y="0">n</tspan><tspan class="cls-240" x="36.5" y="0">t</tspan><tspan class="cls-160" x="40.71" y="0">s</tspan><tspan class="cls-267" x="45.76" y="0">k</tspan><tspan x="51.75" y="0">a</tspan></tspan><tspan class="cls-62"><tspan class="cls-177" x="0" y="16">С</tspan><tspan x="11.58" y="16">т</tspan><tspan class="cls-67" x="19.8" y="16">у</tspan><tspan class="cls-126" x="30.78" y="16">д</tspan><tspan class="cls-244" x="41.61" y="16">е</tspan><tspan class="cls-80" x="51.65" y="16">н</tspan><tspan class="cls-172" x="62.59" y="16">т</tspan><tspan class="cls-125" x="70.85" y="16">сь</tspan><tspan class="cls-199" x="89.64" y="16">к</tspan><tspan x="99.31" y="16">а</tspan></tspan></text>
+  <text transform="translate(32.37 127.56)"><tspan class="cls-76"><tspan class="cls-1" x="0" y="0">S</tspan><tspan class="cls-39" x="6.36" y="0">a</tspan><tspan class="cls-150" x="13.14" y="0">l</tspan><tspan class="cls-101" x="16.43" y="0">t</tspan><tspan class="cls-226" x="20.34" y="0">i</tspan><tspan class="cls-150" x="23.18" y="0">v</tspan><tspan class="cls-160" x="28.85" y="0">s</tspan><tspan class="cls-51" x="33.89" y="0">k</tspan><tspan x="39.88" y="0">a</tspan></tspan><tspan class="cls-62"><tspan class="cls-213" x="0" y="16">С</tspan><tspan class="cls-7" x="11.45" y="16">а</tspan><tspan class="cls-148" x="22.41" y="16">л</tspan><tspan class="cls-246" x="32.79" y="16">т</tspan><tspan class="cls-182" x="40.94" y="16">i</tspan><tspan class="cls-106" x="45.42" y="16">в</tspan><tspan class="cls-125" x="55.31" y="16">сь</tspan><tspan class="cls-199" x="74.1" y="16">к</tspan><tspan x="83.77" y="16">а</tspan></tspan></text>
+  <g>
+    <rect class="cls-68" x="43.87" y="159.56" width="12" height="8"/>
+    <rect class="cls-91" x="39.87" y="151.56" width="8" height="24"/>
+  </g>
+  <g>
+    <rect class="cls-224" x="143.8" y="159.56" width="24" height="8"/>
+    <rect class="cls-91" x="151.8" y="151.56" width="8" height="16"/>
+  </g>
+  <g>
+    <path d="M938.36,169.93c-1.76,1.76-4.06,2.64-6.37,2.63h-.13c-1.59,0-3.12.63-4.24,1.76l-9.87,9.87c-1.13,1.13-1.76,2.65-1.76,4.24v.14c0,2.3-.87,4.6-2.63,6.36-3.52,3.51-9.22,3.51-12.73,0-3.51-3.52-3.51-9.21,0-12.73,1.76-1.76,4.06-2.63,6.36-2.63h.14c1.59,0,3.12-.63,4.24-1.76l9.87-9.87c1.13-1.13,1.76-2.65,1.76-4.24v-.13c-.01-2.31.87-4.61,2.63-6.37,3.51-3.51,9.21-3.51,12.73,0,3.51,3.52,3.51,9.21,0,12.73Z"/>
+    <path class="cls-72" d="M936.24,167.81c-1.18,1.17-2.71,1.75-4.25,1.75h-.56c-2.12,0-4.16.84-5.66,2.34l-10.44,10.44c-1.5,1.5-2.34,3.54-2.34,5.66v.57c0,1.53-.58,3.07-1.75,4.24-2.35,2.34-6.15,2.34-8.49,0-2.34-2.35-2.34-6.14,0-8.49,1.17-1.17,2.7-1.75,4.24-1.75h.56c2.12,0,4.16-.84,5.66-2.34l10.45-10.45c1.5-1.5,2.34-3.54,2.34-5.66v-.55c0-1.54.58-3.08,1.75-4.25,2.34-2.34,6.14-2.34,8.49,0,2.34,2.35,2.34,6.14,0,8.49Z"/>
+    <circle class="cls-91" cx="931.99" cy="163.56" r="3"/>
+    <circle class="cls-54" cx="906.99" cy="188.56" r="3"/>
+  </g>
+  <g>
+    <path d="M789.57,169.93c-1.76,1.76-4.06,2.64-6.37,2.63h-.13c-1.59,0-3.12.63-4.24,1.76l-9.87,9.87c-1.13,1.13-1.76,2.65-1.76,4.24v.14c0,2.3-.87,4.6-2.63,6.36-3.52,3.51-9.22,3.51-12.73,0-3.51-3.52-3.51-9.21,0-12.73,1.76-1.76,4.06-2.63,6.36-2.63h.14c1.59,0,3.12-.63,4.24-1.76l9.87-9.87c1.13-1.13,1.76-2.65,1.76-4.24v-.13c-.01-2.31.87-4.61,2.63-6.37,3.51-3.51,9.21-3.51,12.73,0,3.51,3.52,3.51,9.21,0,12.73Z"/>
+    <path class="cls-72" d="M787.45,167.81c-1.18,1.17-2.71,1.75-4.25,1.75h-.56c-2.12,0-4.16.84-5.66,2.34l-10.44,10.44c-1.5,1.5-2.34,3.54-2.34,5.66v.57c0,1.53-.58,3.07-1.75,4.24-2.35,2.34-6.15,2.34-8.49,0-2.34-2.35-2.34-6.14,0-8.49,1.17-1.17,2.7-1.75,4.24-1.75h.56c2.12,0,4.16-.84,5.66-2.34l10.45-10.45c1.5-1.5,2.34-3.54,2.34-5.66v-.55c0-1.54.58-3.08,1.75-4.25,2.34-2.34,6.14-2.34,8.49,0,2.34,2.35,2.34,6.14,0,8.49Z"/>
+    <circle class="cls-91" cx="783.21" cy="163.56" r="3"/>
+    <circle class="cls-268" cx="758.21" cy="188.56" r="3"/>
+  </g>
+  <text transform="translate(774.71 127.56)"><tspan class="cls-76"><tspan class="cls-157" x="0" y="0">U</tspan><tspan class="cls-230" x="7.81" y="0">n</tspan><tspan class="cls-226" x="14.51" y="0">i</tspan><tspan class="cls-178" x="17.35" y="0">v</tspan><tspan class="cls-137" x="22.85" y="0">e</tspan><tspan class="cls-260" x="28.95" y="0">r</tspan><tspan x="33.13" y="0">s</tspan><tspan class="cls-70" x="38.14" y="0">y</tspan><tspan class="cls-71" x="44.89" y="0">t</tspan><tspan class="cls-261" x="48.71" y="0">e</tspan><tspan x="54.84" y="0">t</tspan></tspan><tspan class="cls-62"><tspan class="cls-8" x="0" y="16">У</tspan><tspan class="cls-181" x="12.4" y="16">н</tspan><tspan class="cls-182" x="23.25" y="16">i</tspan><tspan class="cls-147" x="27.73" y="16">в</tspan><tspan class="cls-24" x="37.66" y="16">е</tspan><tspan class="cls-16" x="47.69" y="16">р</tspan><tspan class="cls-80" x="58.8" y="16">с</tspan><tspan class="cls-139" x="68.05" y="16">и</tspan><tspan class="cls-190" x="78.8" y="16">т</tspan><tspan class="cls-45" x="87.06" y="16">е</tspan><tspan x="97.18" y="16">т</tspan></tspan></text>
+  <text class="cls-59" transform="translate(49.87 199.34)"><tspan x="0" y="0">16 16а 27</tspan></text>
+  <path class="cls-85" d="M41.53,193.04h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-1.49l-.21-.42h-2.11l-.21.42h-1.49c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84ZM41.89,199.98h3.95l-.21-.42h.47l.48.97c.05.1,0,.23-.1.28-.1.05-.23,0-.28-.1l-.16-.31h-4.36l-.16.31c-.05.1-.18.15-.28.1-.1-.05-.15-.18-.1-.28l.48-.97h.47l-.21.42ZM44.18,192.82l.56-.84h-1.74l.56.84h-.5l-.56-.84h-.52c-.12,0-.21-.1-.21-.21s.09-.21.21-.21h3.79c.12,0,.21.09.21.21s-.1.21-.21.21h-.52l-.56.84h-.5ZM40.5,195.14h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM47.24,195.14h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM45.77,197.64c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM41.96,197.64c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM41.96,193.88h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <path class="cls-129" d="M42.3,184.3c-.2,0-.35.17-.34.36,0,.2.17.34.35.33.19,0,.34-.16.34-.35,0-.19-.17-.35-.35-.35ZM45.43,184.31c-.2,0-.35.15-.35.35s.15.34.34.34c.2,0,.35-.14.35-.34,0-.19-.15-.35-.34-.35ZM45.37,181.22h-3.01c-.27,0-.41.14-.41.41v1.77c0,.19.06.25.25.25h3.34c.17,0,.22-.06.22-.22,0-.16,0-.32,0-.48,0-.44,0-.88,0-1.32,0-.27-.14-.41-.41-.41ZM45.37,181.22h-3.01c-.27,0-.41.14-.41.41v1.77c0,.19.06.25.25.25h3.34c.17,0,.22-.06.22-.22,0-.16,0-.32,0-.48,0-.44,0-.88,0-1.32,0-.27-.14-.41-.41-.41ZM45.43,184.31c-.2,0-.35.15-.35.35s.15.34.34.34c.2,0,.35-.14.35-.34,0-.19-.15-.35-.34-.35ZM42.3,184.3c-.2,0-.35.17-.34.36,0,.2.17.34.35.33.19,0,.34-.16.34-.35,0-.19-.17-.35-.35-.35ZM47.02,179.56h-6.31c-.46,0-.85.38-.85.84v6.32c0,.46.38.84.85.84h6.31c.46,0,.85-.38.85-.84v-6.32c0-.46-.38-.84-.85-.84ZM41.1,182.24c-.05,0-.09,0-.17.01v.16c0,.18,0,.35-.01.54,0,.11-.09.15-.19.14-.1,0-.13-.08-.13-.17v-.84c0-.1.05-.17.15-.17.11,0,.22,0,.35,0v.33ZM42.5,186.5c-.22.12-.47.1-.7.01-.17-.07-.2-.25-.16-.62h1.02c-.01.22.08.47-.16.61ZM45.97,186.49c-.12.09-.59.11-.73.02-.24-.15-.14-.4-.17-.63h1.03c-.02.22.06.44-.14.61ZM46.46,185.29c0,.27-.13.4-.4.4h-4.38c-.3,0-.42-.12-.42-.42v-3.99c0-.45.28-.74.73-.74h3.74c.43,0,.72.29.72.73v4.02ZM47.14,182.95c0,.1-.07.15-.16.16-.09,0-.17-.07-.17-.18,0-.17,0-.35,0-.52v-.15c-.07,0-.12,0-.17-.01v-.33c.12,0,.24,0,.35,0,.09,0,.14.07.14.16v.87ZM45.37,181.22h-3.01c-.27,0-.41.14-.41.41v1.77c0,.19.06.25.25.25h3.34c.17,0,.22-.06.22-.22,0-.16,0-.32,0-.48,0-.44,0-.88,0-1.32,0-.27-.14-.41-.41-.41ZM45.43,184.31c-.2,0-.35.15-.35.35s.15.34.34.34c.2,0,.35-.14.35-.34,0-.19-.15-.35-.34-.35ZM42.3,184.3c-.2,0-.35.17-.34.36,0,.2.17.34.35.33.19,0,.34-.16.34-.35,0-.19-.17-.35-.35-.35ZM42.3,184.3c-.2,0-.35.17-.34.36,0,.2.17.34.35.33.19,0,.34-.16.34-.35,0-.19-.17-.35-.35-.35ZM45.43,184.31c-.2,0-.35.15-.35.35s.15.34.34.34c.2,0,.35-.14.35-.34,0-.19-.15-.35-.34-.35ZM45.37,181.22h-3.01c-.27,0-.41.14-.41.41v1.77c0,.19.06.25.25.25h3.34c.17,0,.22-.06.22-.22,0-.16,0-.32,0-.48,0-.44,0-.88,0-1.32,0-.27-.14-.41-.41-.41ZM45.37,181.22h-3.01c-.27,0-.41.14-.41.41v1.77c0,.19.06.25.25.25h3.34c.17,0,.22-.06.22-.22,0-.16,0-.32,0-.48,0-.44,0-.88,0-1.32,0-.27-.14-.41-.41-.41ZM45.43,184.31c-.2,0-.35.15-.35.35s.15.34.34.34c.2,0,.35-.14.35-.34,0-.19-.15-.35-.34-.35ZM42.3,184.3c-.2,0-.35.17-.34.36,0,.2.17.34.35.33.19,0,.34-.16.34-.35,0-.19-.17-.35-.35-.35Z"/>
+  <text class="cls-58" transform="translate(50.05 183.12)"><tspan class="cls-130"><tspan class="cls-115" x="0" y="0">Т</tspan><tspan class="cls-188" x="2.88" y="0">е</tspan><tspan class="cls-43" x="6.16" y="0">р</tspan><tspan class="cls-163" x="9.75" y="0">мі</tspan><tspan class="cls-43" x="15.47" y="0">н</tspan><tspan class="cls-13" x="19.04" y="0">а</tspan><tspan x="22.18" y="0">л </tspan><tspan class="cls-243" x="26.82" y="0">«</tspan><tspan class="cls-84" x="29.63" y="0">С</tspan><tspan class="cls-94" x="33.42" y="0">а</tspan><tspan class="cls-134" x="36.56" y="0">лт</tspan><tspan class="cls-26" x="42.64" y="0">і</tspan><tspan class="cls-22" x="44.22" y="0">вс</tspan><tspan class="cls-175" x="50.49" y="0">ь</tspan><tspan class="cls-31" x="53.55" y="0">к</tspan><tspan class="cls-257" x="56.74" y="0">а</tspan><tspan class="cls-156" x="59.85" y="0">»</tspan></tspan><tspan class="cls-34"><tspan class="cls-206" x="0" y="4">B</tspan><tspan class="cls-236" x="2.35" y="4">u</tspan><tspan x="4.48" y="4">s </tspan><tspan class="cls-247" x="6.85" y="4">t</tspan><tspan class="cls-187" x="8.14" y="4">e</tspan><tspan class="cls-202" x="10.07" y="4">r</tspan><tspan class="cls-191" x="11.36" y="4">m</tspan><tspan class="cls-209" x="14.56" y="4">ina</tspan><tspan x="19.45" y="4">l </tspan><tspan class="cls-208" x="21.15" y="4">«</tspan><tspan class="cls-243" x="22.87" y="4">S</tspan><tspan class="cls-209" x="24.83" y="4">a</tspan><tspan class="cls-20" x="26.71" y="4">l</tspan><tspan class="cls-185" x="27.64" y="4">t</tspan><tspan class="cls-164" x="28.95" y="4">ivs</tspan><tspan class="cls-232" x="33.33" y="4">k</tspan><tspan class="cls-128" x="35.27" y="4">a</tspan><tspan class="cls-234" x="37.15" y="4">»</tspan></tspan></text>
+  <text transform="translate(923.5 194.57)"><tspan class="cls-64"><tspan class="cls-252" x="0" y="0">М</tspan><tspan class="cls-238" x="13.38" y="0">а</tspan><tspan class="cls-161" x="22.98" y="0">й</tspan><tspan class="cls-259" x="32.44" y="0">д</tspan><tspan class="cls-194" x="41.94" y="0">а</tspan><tspan x="51.46" y="0">н</tspan></tspan><tspan class="cls-64"><tspan class="cls-79" x="0" y="14">К</tspan><tspan class="cls-162" x="9.59" y="14">о</tspan><tspan x="18.62" y="14">н</tspan><tspan class="cls-240" x="28.24" y="14">с</tspan><tspan class="cls-48" x="36.74" y="14">т</tspan><tspan class="cls-276" x="44.01" y="14">и</tspan><tspan class="cls-138" x="53.42" y="14">т</tspan><tspan class="cls-121" x="61.17" y="14">у</tspan><tspan class="cls-78" x="69.44" y="14">ц</tspan><tspan class="cls-241" x="79.14" y="14">і</tspan><tspan x="83.31" y="14">ї</tspan></tspan><tspan class="cls-75"><tspan class="cls-166" x="0" y="24">M</tspan><tspan class="cls-253" x="7.73" y="24">a</tspan><tspan class="cls-112" x="13.16" y="24">yd</tspan><tspan class="cls-101" x="24.11" y="24">a</tspan><tspan class="cls-189" x="29.53" y="24">n </tspan><tspan class="cls-50" x="37" y="24">K</tspan><tspan class="cls-82" x="42.57" y="24">o</tspan><tspan class="cls-99" x="47.65" y="24">n</tspan><tspan class="cls-248" x="53.14" y="24">s</tspan><tspan class="cls-2" x="57.22" y="24">t</tspan><tspan class="cls-218" x="60.27" y="24">y</tspan><tspan class="cls-69" x="65.69" y="24">t</tspan><tspan class="cls-80" x="68.72" y="24">u</tspan><tspan class="cls-228" x="74.11" y="24">t</tspan><tspan class="cls-177" x="77.49" y="24">s</tspan><tspan class="cls-189" x="81.52" y="24">i</tspan><tspan class="cls-101" x="83.69" y="24">y</tspan><tspan class="cls-189" x="89.07" y="24">i</tspan></tspan></text>
+  <text transform="translate(774.71 194.57)"><tspan class="cls-64"><tspan class="cls-104" x="0" y="0">Д</tspan><tspan class="cls-277" x="11.36" y="0">ер</tspan><tspan class="cls-83" x="29.68" y="0">ж</tspan><tspan class="cls-245" x="41.95" y="0">п</tspan><tspan class="cls-204" x="51.37" y="0">р</tspan><tspan class="cls-162" x="61.1" y="0">о</tspan><tspan x="70.13" y="0">м</tspan></tspan><tspan class="cls-75"><tspan class="cls-158" x="0" y="10">D</tspan><tspan class="cls-7" x="6.71" y="10">e</tspan><tspan class="cls-116" x="11.59" y="10">r</tspan><tspan class="cls-117" x="14.96" y="10">z</tspan><tspan class="cls-205" x="19.04" y="10">h</tspan><tspan class="cls-183" x="24.43" y="10">p</tspan><tspan class="cls-117" x="29.91" y="10">r</tspan><tspan class="cls-82" x="33.1" y="10">o</tspan><tspan class="cls-86" x="38.18" y="10">m</tspan></tspan></text>
+  <text class="cls-61" transform="translate(951.19 179.34)"><tspan class="cls-86" x="0" y="0">11 40 </tspan><tspan class="cls-142" x="20.94" y="0">5</tspan><tspan class="cls-189" x="25.51" y="0">5 58</tspan></text>
+  <path class="cls-110" d="M942.86,173.05h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-5.51c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84h0ZM946.39,172.83l1.41-1.21c.09-.08.22-.07.3.02.07.09.07.22-.02.29l-1.04.9h-.64ZM943.86,172.83l1.41-1.21c.09-.08.22-.07.3.02.07.09.07.22-.02.29l-1.04.9h-.64ZM941.82,175.14h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM948.56,175.14h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM946.67,179.56h1.26v.42c0,.23-.19.42-.42.42h-.42c-.23,0-.42-.19-.42-.42v-.42ZM942.46,179.56h1.26v.42c0,.23-.19.42-.42.42h-.42c-.23,0-.42-.19-.42-.42v-.42ZM947.1,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42h0ZM943.29,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42h0ZM943.29,173.88h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <g>
+    <rect class="cls-251" y="0" width="1051.68" height="72"/>
+    <g class="cls-74">
+      <g class="cls-81">
+        <rect class="cls-90" y="0" width="1051.68" height="72"/>
+      </g>
+    </g>
+  </g>
+  <text transform="translate(54.49 35.64)"><tspan class="cls-60"><tspan class="cls-144" x="0" y="0">С</tspan><tspan class="cls-12" x="11.32" y="0">а</tspan><tspan class="cls-73" x="22.15" y="0">л</tspan><tspan class="cls-8" x="32.41" y="0">т</tspan><tspan class="cls-107" x="40.46" y="0">і</tspan><tspan class="cls-37" x="44.91" y="0">в</tspan><tspan class="cls-96" x="54.68" y="0">сь</tspan><tspan class="cls-124" x="73.21" y="0">к</tspan><tspan class="cls-140" x="82.76" y="0">а </tspan><tspan class="cls-210" x="97.89" y="0">л</tspan><tspan class="cls-107" x="108.07" y="0">ін</tspan><tspan class="cls-97" x="123.27" y="0">і</tspan><tspan class="cls-189" x="127.76" y="0">я</tspan></tspan><tspan class="cls-76"><tspan class="cls-42" x="0" y="12">B</tspan><tspan class="cls-18" x="7.57" y="12">l</tspan><tspan class="cls-227" x="10.66" y="12">ue </tspan><tspan class="cls-196" x="26" y="12">l</tspan><tspan class="cls-203" x="29.2" y="12">i</tspan><tspan class="cls-216" x="31.82" y="12">ne</tspan></tspan></text>
+  <path class="cls-91" d="M36,24q-12,0-12,12t12,12,12-12-12-12ZM40.84,41.79h-9.15v-1.82l4.67-4.41c.38-.35.64-.64.81-.9.17-.28.29-.52.36-.73.05-.23.09-.43.09-.6,0-.48-.16-.86-.48-1.12-.33-.26-.81-.38-1.45-.38-.5,0-.97.09-1.4.29-.43.19-.8.5-1.11.92l-2.04-1.31c.47-.69,1.11-1.24,1.94-1.64.83-.41,1.8-.61,2.87-.61.9,0,1.69.14,2.37.43.67.29,1.19.71,1.57,1.24.36.52.55,1.16.55,1.9,0,.38-.05.78-.14,1.16-.1.4-.29.8-.59,1.23-.29.42-.73.9-1.3,1.44l-2.78,2.63h5.2v2.28Z"/>
+  <g>
+    <rect class="cls-275" x="271.28" y="159.56" width="24" height="8"/>
+    <rect class="cls-91" x="279.28" y="151.56" width="8" height="16"/>
+  </g>
+  <text transform="translate(393.33 111.57)"><tspan class="cls-76"><tspan class="cls-157" x="0" y="0">A</tspan><tspan class="cls-51" x="7.9" y="0">k</tspan><tspan class="cls-123" x="13.89" y="0">a</tspan><tspan class="cls-42" x="20.74" y="0">d</tspan><tspan class="cls-137" x="27.56" y="0">e</tspan><tspan class="cls-171" x="33.66" y="0">m</tspan><tspan class="cls-235" x="44.12" y="0">i</tspan><tspan class="cls-47" x="46.82" y="0">k</tspan><tspan class="cls-169" x="52.91" y="0">a </tspan><tspan class="cls-136" x="61.58" y="0">B</tspan><tspan class="cls-47" x="69.33" y="0">a</tspan><tspan class="cls-36" x="76.09" y="0">r</tspan><tspan class="cls-152" x="80.1" y="0">a</tspan><tspan class="cls-108" x="86.86" y="0">b</tspan><tspan class="cls-211" x="93.8" y="0">a</tspan><tspan class="cls-160" x="100.71" y="0">s</tspan><tspan x="105.75" y="0">h</tspan><tspan class="cls-176" x="112.56" y="0">o</tspan><tspan class="cls-222" x="118.83" y="0">v</tspan><tspan x="124.36" y="0">a</tspan></tspan><tspan class="cls-62"><tspan class="cls-30" x="0" y="16">А</tspan><tspan class="cls-199" x="12.61" y="16">к</tspan><tspan class="cls-190" x="22.28" y="16">а</tspan><tspan class="cls-126" x="33.3" y="16">д</tspan><tspan class="cls-244" x="44.14" y="16">е</tspan><tspan class="cls-181" x="54.17" y="16">м</tspan><tspan class="cls-198" x="66.91" y="16">i</tspan><tspan class="cls-199" x="71.39" y="16">к</tspan><tspan x="81.07" y="16">а</tspan></tspan><tspan class="cls-62"><tspan class="cls-55" x="0" y="32">Б</tspan><tspan class="cls-15" x="11.78" y="32">а</tspan><tspan class="cls-120" x="22.65" y="32">р</tspan><tspan class="cls-35" x="33.8" y="32">а</tspan><tspan class="cls-95" x="44.76" y="32">б</tspan><tspan class="cls-15" x="55.52" y="32">а</tspan><tspan class="cls-28" x="66.39" y="32">ш</tspan><tspan class="cls-7" x="81.66" y="32">о</tspan><tspan class="cls-17" x="91.97" y="32">в</tspan><tspan x="101.91" y="32">а</tspan></tspan></text>
+  <g>
+    <rect class="cls-102" x="392.83" y="159.56" width="24" height="8"/>
+    <rect class="cls-91" x="400.83" y="151.56" width="8" height="16"/>
+  </g>
+  <g>
+    <rect class="cls-29" x="541.6" y="159.56" width="24" height="8"/>
+    <rect class="cls-91" x="549.6" y="151.56" width="8" height="16"/>
+  </g>
+  <text transform="translate(542.1 127.56)"><tspan class="cls-76"><tspan class="cls-207" x="0" y="0">K</tspan><tspan class="cls-152" x="6.84" y="0">y</tspan><tspan class="cls-226" x="13.55" y="0">i</tspan><tspan class="cls-150" x="16.39" y="0">v</tspan><tspan class="cls-160" x="22.06" y="0">s</tspan><tspan class="cls-197" x="27.11" y="0">k</tspan><tspan class="cls-42" x="33.09" y="0">a</tspan></tspan><tspan class="cls-62"><tspan class="cls-231" x="0" y="16">К</tspan><tspan class="cls-151" x="10.95" y="16">и</tspan><tspan class="cls-127" x="21.66" y="16">ї</tspan><tspan class="cls-106" x="26.21" y="16">в</tspan><tspan class="cls-133" x="36.1" y="16">сь</tspan><tspan class="cls-199" x="54.89" y="16">к</tspan><tspan class="cls-239" x="64.56" y="16">а</tspan></tspan></text>
+  <g>
+    <rect class="cls-23" x="634.33" y="159.56" width="24" height="8"/>
+    <rect class="cls-91" x="642.33" y="151.56" width="8" height="16"/>
+  </g>
+  <text transform="translate(634.83 111.57)"><tspan class="cls-76"><tspan class="cls-103" x="0" y="0">Y</tspan><tspan class="cls-47" x="7.86" y="0">a</tspan><tspan class="cls-249" x="14.62" y="0">r</tspan><tspan class="cls-11" x="18.59" y="0">o</tspan><tspan class="cls-226" x="25.04" y="0">s</tspan><tspan class="cls-211" x="30.1" y="0">la</tspan><tspan class="cls-222" x="40.3" y="0">v</tspan><tspan class="cls-42" x="45.84" y="0">a </tspan><tspan class="cls-195" x="55.35" y="0">M</tspan><tspan x="64.83" y="0">u</tspan><tspan class="cls-235" x="71.6" y="0">d</tspan><tspan class="cls-249" x="78.33" y="0">r</tspan><tspan class="cls-56" x="82.3" y="0">o</tspan><tspan class="cls-169" x="88.64" y="0">ho</tspan></tspan><tspan class="cls-62"><tspan class="cls-111" x="0" y="16">Я</tspan><tspan class="cls-38" x="11.46" y="16">р</tspan><tspan class="cls-10" x="22.57" y="16">о</tspan><tspan class="cls-237" x="32.98" y="16">с</tspan><tspan class="cls-21" x="42.65" y="16">л</tspan><tspan class="cls-15" x="53.1" y="16">а</tspan><tspan class="cls-172" x="63.97" y="16">в</tspan><tspan x="73.9" y="16">а</tspan></tspan><tspan class="cls-62"><tspan class="cls-263" x="0" y="32">М</tspan><tspan class="cls-5" x="15.13" y="32">у</tspan><tspan class="cls-87" x="26.1" y="32">д</tspan><tspan class="cls-16" x="37.11" y="32">р</tspan><tspan class="cls-35" x="48.22" y="32">о</tspan><tspan class="cls-262" x="58.54" y="32">г</tspan><tspan x="66.58" y="32">о</tspan></tspan></text>
+  <g>
+    <path class="cls-268" d="M758.21,218.56c-8.58,0-9-.42-9-9s.42-9,9-9,9,.42,9,9-.42,9-9,9Z"/>
+    <path class="cls-72" d="M758.21,201.56q8,0,8,8t-8,8-8-8,8-8M755.39,206.96h3.44l-1.66,1.88v1.23h.85c.53,0,.92.08,1.15.27.24.17.36.41.36.73s-.13.58-.4.76c-.27.18-.63.28-1.11.28-.41,0-.82-.07-1.23-.2-.4-.14-.76-.31-1.07-.53l-.73,1.43c.39.28.86.48,1.41.63.56.15,1.12.23,1.67.23.77,0,1.41-.13,1.89-.37.5-.25.86-.58,1.1-.97.24-.39.36-.82.36-1.27,0-.7-.25-1.28-.75-1.72-.37-.31-.84-.52-1.44-.6l1.82-2.07v-1.21h-5.65v1.5M758.21,199.56c-4.55,0-6.83,0-8.41,1.59-1.59,1.59-1.59,3.87-1.59,8.41s0,6.83,1.59,8.41c1.59,1.59,3.87,1.59,8.41,1.59s6.83,0,8.41-1.59c1.59-1.59,1.59-3.87,1.59-8.41s0-6.83-1.59-8.41c-1.59-1.59-3.87-1.59-8.41-1.59h0Z"/>
+  </g>
+  <g>
+    <path class="cls-54" d="M906.99,218.56c-8.58,0-9-.42-9-9s.42-9,9-9,9,.42,9,9-.42,9-9,9Z"/>
+    <path class="cls-72" d="M906.99,201.56q8,0,8,8t-8,8-8-8,8-8M904.79,207.03h1.59v6.57h1.88v-8.07h-3.47v1.5M906.99,199.56c-4.55,0-6.83,0-8.41,1.59-1.59,1.59-1.59,3.87-1.59,8.41s0,6.83,1.59,8.41c1.59,1.59,3.87,1.59,8.41,1.59s6.83,0,8.41-1.59c1.59-1.59,1.59-3.87,1.59-8.41s0-6.83-1.59-8.41c-1.59-1.59-3.87-1.59-8.41-1.59h0Z"/>
+  </g>
+  <g>
+    <g>
+      <rect class="cls-72" x="926.47" y="50.44" width="2.61" height="21.56"/>
+      <polygon class="cls-72" points="932.57 50.44 931.12 72 929.83 72 929.83 50.44 932.57 50.44"/>
+      <polygon class="cls-72" points="935.25 72 931.87 72 933.32 50.44 933.81 50.44 935.25 72"/>
+      <path class="cls-72" d="M940.4,50.44v1.69c-.91.55-1.7,1.24-2.36,2.07v-3.76h2.36Z"/>
+      <path class="cls-72" d="M940.4,55.06v10.02h-1.94v-5.41c0-.86.17-1.71.51-2.51.32-.77.79-1.46,1.38-2.05l.04-.05Z"/>
+      <path class="cls-72" d="M942.23,51.29c-.37.12-.73.26-1.08.43v-1.28h1.02l.06.85Z"/>
+      <path class="cls-72" d="M943.18,65.08h-2.03v-10.64c.38-.29.8-.52,1.25-.71l.79,11.35Z"/>
+      <path class="cls-72" d="M946.91,50.44l-.04.66c-.62-.15-1.28-.23-1.95-.23s-1.33.08-1.95.23l-.04-.66h3.99Z"/>
+      <rect class="cls-72" x="938.46" y="67.51" width="1.94" height="4.49"/>
+      <polygon class="cls-72" points="943.41 68.42 941.15 68.42 941.15 67.51 943.35 67.51 943.41 68.42"/>
+      <polygon class="cls-72" points="945.72 67.51 945.66 68.42 944.16 68.42 944.1 67.51 945.72 67.51"/>
+      <rect class="cls-72" x="941.15" y="69.17" width="7.53" height="2.83"/>
+      <rect class="cls-72" x="923" y="48" width="43.83" height="1.69"/>
+      <rect class="cls-72" x="924.22" y="50.44" width="1.5" height="21.56"/>
+      <polygon class="cls-72" points="935.7 67.51 936.12 67.51 936.12 72 936 72 935.7 67.51"/>
+      <path class="cls-72" d="M937.29,50.44v4.86c-.74,1.28-1.17,2.77-1.17,4.37v5.41h-.58l-.98-14.64h2.74Z"/>
+      <path class="cls-72" d="M952.95,65.83v-6.16c0-4.44-3.6-8.04-8.04-8.04s-8.04,3.6-8.04,8.04v6.16h-.71v.93h.71v5.24h.84v-5.24h14.4v5.24h.84v-5.24h.71v-.93h-.71ZM952.11,65.83h-14.4v-6.16c0-.98.2-1.91.57-2.81.36-.85.88-1.63,1.54-2.29.66-.66,1.43-1.18,2.29-1.54.89-.37,1.83-.57,2.8-.57s1.91.2,2.8.57c.86.36,1.63.88,2.29,1.54.66.66,1.18,1.43,1.54,2.29.37.89.57,1.83.57,2.81v6.16Z"/>
+      <path class="cls-72" d="M946.7,53.47l-.8,11.61h-1.96l-.8-11.61c.58-.17,1.18-.25,1.79-.25s1.21.08,1.79.25Z"/>
+    </g>
+    <g>
+      <rect class="cls-72" x="960.75" y="50.44" width="2.61" height="21.56"/>
+      <polygon class="cls-72" points="957.26 50.44 958.71 72 960 72 960 50.44 957.26 50.44"/>
+      <polygon class="cls-72" points="954.57 72 957.96 72 956.51 50.44 956.02 50.44 954.57 72"/>
+      <path class="cls-72" d="M949.43,50.44v1.69c.91.55,1.7,1.24,2.36,2.07v-3.76s-2.36,0-2.36,0Z"/>
+      <path class="cls-72" d="M949.43,55.06v10.02s1.94,0,1.94,0v-5.41c0-.86-.17-1.71-.51-2.51-.32-.77-.79-1.46-1.38-2.05l-.04-.05Z"/>
+      <path class="cls-72" d="M947.6,51.29c.37.12.73.26,1.08.43v-1.28s-1.02,0-1.02,0l-.06.85Z"/>
+      <path class="cls-72" d="M946.65,65.08h2.03s0-10.64,0-10.64c-.38-.29-.8-.52-1.25-.71l-.79,11.35Z"/>
+      <rect class="cls-72" x="949.43" y="67.51" width="1.94" height="4.49"/>
+      <polygon class="cls-72" points="946.41 68.42 948.68 68.42 948.68 67.51 946.47 67.51 946.41 68.42"/>
+      <rect class="cls-72" x="964.11" y="50.44" width="1.5" height="21.56"/>
+      <polygon class="cls-72" points="954.12 67.51 953.7 67.51 953.7 72 953.82 72 954.12 67.51"/>
+      <path class="cls-72" d="M952.53,50.44v4.86c.74,1.28,1.17,2.77,1.17,4.37v5.41s.58,0,.58,0l.98-14.64h-2.74Z"/>
+    </g>
+  </g>
+  <text class="cls-77" transform="translate(923 20)"><tspan class="cls-132"><tspan class="cls-154" x="0" y="0">І</tspan><tspan class="cls-217" x="2.24" y="0">С</tspan><tspan class="cls-109" x="7.59" y="0">Т</tspan><tspan class="cls-154" x="11.76" y="0">О</tspan><tspan class="cls-270" x="17.71" y="0">Р</tspan><tspan class="cls-256" x="22.7" y="0">И</tspan><tspan class="cls-214" x="28.52" y="0">ЧНИ</tspan><tspan x="44.95" y="0">Й </tspan><tspan class="cls-57" x="52.59" y="0">М</tspan><tspan class="cls-271" x="59.4" y="0">У</tspan><tspan class="cls-135" x="64.49" y="0">З</tspan><tspan class="cls-145" x="68.94" y="0">Е</tspan><tspan x="73.56" y="0">Й</tspan></tspan><tspan class="cls-264"><tspan class="cls-41" x="0" y="5">H</tspan><tspan class="cls-269" x="3.3" y="5">I</tspan><tspan class="cls-208" x="4.63" y="5">S</tspan><tspan class="cls-279" x="7.27" y="5">T</tspan><tspan class="cls-168" x="9.62" y="5">OR</tspan><tspan class="cls-26" x="16.05" y="5">I</tspan><tspan class="cls-170" x="17.38" y="5">C</tspan><tspan class="cls-100" x="20.4" y="5">A</tspan><tspan x="23.42" y="5">L </tspan><tspan class="cls-33" x="26.87" y="5">MU</tspan><tspan class="cls-141" x="33.97" y="5">S</tspan><tspan class="cls-45" x="36.54" y="5">E</tspan><tspan class="cls-219" x="39.2" y="5">U</tspan><tspan class="cls-113" x="42.42" y="5">M</tspan></tspan></text>
+  <path class="cls-85" d="M153.47,173.05h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-1.49l-.21-.42h-2.11l-.21.42h-1.49c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84ZM153.83,179.98h3.95l-.21-.42h.47l.48.97c.05.1,0,.23-.1.28-.1.05-.23,0-.28-.1l-.16-.31h-4.36l-.16.31c-.05.1-.18.15-.28.1-.1-.05-.15-.18-.1-.28l.48-.97h.47l-.21.42ZM156.12,172.83l.56-.84h-1.74l.56.84h-.5l-.56-.84h-.52c-.12,0-.21-.1-.21-.21s.09-.21.21-.21h3.79c.12,0,.21.09.21.21s-.1.21-.21.21h-.52l-.56.84h-.5ZM152.43,175.14h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM159.17,175.14h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM157.71,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM153.9,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM153.9,173.88h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <path class="cls-110" d="M153.47,186.32h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-5.51c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84h0ZM157,186.1l1.41-1.21c.09-.08.22-.07.3.02.07.09.07.22-.02.29l-1.04.9h-.64ZM154.47,186.1l1.41-1.21c.09-.08.22-.07.3.02.07.09.07.22-.02.29l-1.04.9h-.64ZM152.43,188.41h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM159.17,188.41h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM157.28,192.83h1.26v.42c0,.23-.19.42-.42.42h-.42c-.23,0-.42-.19-.42-.42v-.42ZM153.07,192.83h1.26v.42c0,.23-.19.42-.42.42h-.42c-.23,0-.42-.19-.42-.42v-.42ZM157.71,190.92c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42h0ZM153.9,190.92c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42h0ZM153.9,187.15h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <text class="cls-63" transform="translate(161.8 192.61)"><tspan x="0" y="0">34</tspan></text>
+  <text class="cls-59" transform="translate(161.8 179.34)"><tspan x="0" y="0">16 16а 27</tspan></text>
+  <path class="cls-85" d="M280.94,173.05h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-1.49l-.21-.42h-2.11l-.21.42h-1.49c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84ZM281.31,179.98h3.95l-.21-.42h.47l.48.97c.05.1,0,.23-.1.28-.1.05-.23,0-.28-.1l-.16-.31h-4.36l-.16.31c-.05.1-.18.15-.28.1-.1-.05-.15-.18-.1-.28l.48-.97h.47l-.21.42ZM283.59,172.83l.56-.84h-1.74l.56.84h-.5l-.56-.84h-.52c-.12,0-.21-.1-.21-.21s.09-.21.21-.21h3.79c.12,0,.21.09.21.21s-.1.21-.21.21h-.52l-.56.84h-.5ZM279.91,175.14h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM286.65,175.14h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM285.18,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM281.38,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM281.38,173.88h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <text class="cls-59" transform="translate(289.28 179.34)"><tspan x="0" y="0">16 16а 27</tspan></text>
+  <path class="cls-85" d="M402.49,173.05h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-1.49l-.21-.42h-2.11l-.21.42h-1.49c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84ZM402.85,179.98h3.95l-.21-.42h.47l.48.97c.05.1,0,.23-.1.28-.1.05-.23,0-.28-.1l-.16-.31h-4.36l-.16.31c-.05.1-.18.15-.28.1-.1-.05-.15-.18-.1-.28l.48-.97h.47l-.21.42ZM405.14,172.83l.56-.84h-1.74l.56.84h-.5l-.56-.84h-.52c-.12,0-.21-.1-.21-.21s.09-.21.21-.21h3.79c.12,0,.21.09.21.21s-.1.21-.21.21h-.52l-.56.84h-.5ZM401.46,175.14h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM408.2,175.14h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM406.73,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM402.92,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM402.92,173.88h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <path class="cls-110" d="M402.49,186.32h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-5.51c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84h0ZM406.02,186.1l1.41-1.21c.09-.08.22-.07.3.02.07.09.07.22-.02.29l-1.04.9h-.64ZM403.5,186.1l1.41-1.21c.09-.08.22-.07.3.02.07.09.07.22-.02.29l-1.04.9h-.64ZM401.46,188.41h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM408.2,188.41h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM406.3,192.83h1.26v.42c0,.23-.19.42-.42.42h-.42c-.23,0-.42-.19-.42-.42v-.42ZM402.09,192.83h1.26v.42c0,.23-.19.42-.42.42h-.42c-.23,0-.42-.19-.42-.42v-.42ZM406.73,190.92c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42h0ZM402.92,190.92c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42h0ZM402.92,187.15h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <text class="cls-61" transform="translate(410.83 192.61)"><tspan class="cls-65" x="0" y="0">2</tspan><tspan class="cls-86" x="4.47" y="0">4</tspan></text>
+  <text class="cls-59" transform="translate(410.83 179.34)"><tspan x="0" y="0">16 16а 27</tspan></text>
+  <path class="cls-85" d="M551.27,173.05h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-1.49l-.21-.42h-2.11l-.21.42h-1.49c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84ZM551.63,179.98h3.95l-.21-.42h.47l.48.97c.05.1,0,.23-.1.28-.1.05-.23,0-.28-.1l-.16-.31h-4.36l-.16.31c-.05.1-.18.15-.28.1-.1-.05-.15-.18-.1-.28l.48-.97h.47l-.21.42ZM553.92,172.83l.56-.84h-1.74l.56.84h-.5l-.56-.84h-.52c-.12,0-.21-.1-.21-.21s.09-.21.21-.21h3.79c.12,0,.21.09.21.21s-.1.21-.21.21h-.52l-.56.84h-.5ZM550.23,175.14h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM556.97,175.14h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM555.5,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM551.7,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42ZM551.7,173.88h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <text class="cls-59" transform="translate(559.6 179.34)"><tspan x="0" y="0">16 16а</tspan></text>
+  <path class="cls-110" d="M793.87,173.05h4.67c.46,0,.84.38.84.84v5.03c0,.23-.19.42-.42.42h-5.51c-.23,0-.42-.19-.42-.42v-5.03c0-.46.38-.84.84-.84h0ZM797.4,172.83l1.41-1.21c.09-.08.22-.07.3.02.07.09.07.22-.02.29l-1.04.9h-.64ZM794.87,172.83l1.41-1.21c.09-.08.22-.07.3.02.07.09.07.22-.02.29l-1.04.9h-.64ZM792.83,175.14h-.21v.84c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-1.05c0-.12.09-.21.21-.21h.42v.42ZM799.57,175.14h0v-.42h.42c.12,0,.21.1.21.21v1.05c0,.12-.1.21-.21.21s-.21-.1-.21-.21v-.84h-.21ZM797.68,179.56h1.26v.42c0,.23-.19.42-.42.42h-.42c-.23,0-.42-.19-.42-.42v-.42ZM793.47,179.56h1.26v.42c0,.23-.19.42-.42.42h-.42c-.23,0-.42-.19-.42-.42v-.42ZM798.11,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42h0ZM794.3,177.65c.23,0,.42.19.42.42s-.19.42-.42.42-.42-.19-.42-.42.19-.42.42-.42h0ZM794.3,173.88h3.81c.23,0,.42.19.42.42v2.32c0,.12-.1.21-.21.21h-4.23c-.12,0-.21-.1-.21-.21v-2.32c0-.23.19-.42.42-.42h0Z"/>
+  <text class="cls-61" transform="translate(802.2 179.34)"><tspan class="cls-189" x="0" y="0">2 40 </tspan><tspan class="cls-142" x="19.57" y="0">5</tspan><tspan class="cls-189" x="24.14" y="0">5 58</tspan></text>
+  <g>
+    <path class="cls-72" d="M806.91,65.26h-2.32v-1.06h2.32v-.32h2.9v-.57h-1.51v-1.06h1.51v-.89h-1.51v-1.06h1.51v-.89h-1.51v-1.06h1.51v-.89h-1.51v-1.06h1.51v-.89h-1.51v-1.06h1.51v-.89h-1.51v-1.06h1.51v-.89h-1.51v-1.06h1.51v-1.36h-8.61v1.36h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h5.8v-.89h-2.41v-1.06h2.41v-.89h-2.41v-1.06h2.41v-.89h-2.41v-1.06h2.41v-.32h-.09v-.57ZM804.59,50.54h2.88v1.06h-2.88v-1.06ZM804.59,52.5h2.88v1.06h-2.88v-1.06ZM804.59,54.45h2.88v1.06h-2.88v-1.06ZM804.59,56.4h2.88v1.06h-2.88v-1.06ZM804.59,58.35h2.88v1.06h-2.88v-1.06ZM804.59,60.3h2.88v1.06h-2.88v-1.06ZM804.59,62.25h2.88v1.06h-2.88v-1.06Z"/>
+    <polygon class="cls-72" points="820.07 64.2 820.07 65.51 819.98 65.51 819.98 72 819.23 72 819.23 65.51 817.61 65.51 817.61 72 816.86 72 816.86 65.51 815.17 65.51 815.17 72 814.41 72 814.41 65.51 812.88 65.51 812.88 72 812.13 72 812.13 65.51 810.44 65.51 810.44 72 809.69 72 809.69 65.51 808.07 65.51 808.07 72 807.32 72 807.32 65.51 807.23 65.51 807.23 64.2 820.07 64.2"/>
+    <path class="cls-72" d="M800.88,50.54v-3.16h-4.5v3.62h.93v-.46h.85v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h.53v1.06h-.53v.89h3.24v-20.39h0v-1.06ZM798.16,49.66h-.85v-1.06h.85v1.06ZM799.94,71.11h-.85v-1.06h.85v1.06ZM799.94,69.16h-.85v-1.06h.85v1.06ZM799.94,67.21h-.85v-1.06h.85v1.06ZM799.94,65.26h-.85v-1.06h.85v1.06ZM799.94,63.31h-.85v-1.06h.85v1.06ZM799.94,61.36h-.85v-1.06h.85v1.06ZM799.94,59.41h-.85v-1.06h.85v1.06ZM799.94,57.46h-.85v-1.06h.85v1.06ZM799.94,55.51h-.85v-1.06h.85v1.06ZM799.94,53.56h-.85v-1.06h.85v1.06ZM799.94,51.61h-.85v-1.06h.85v1.06ZM799.94,49.66h-.85v-1.06h.85v1.06Z"/>
+    <rect class="cls-72" x="808.39" y="65.83" width=".97" height=".32"/>
+    <rect class="cls-72" x="808.39" y="67.21" width=".97" height=".89"/>
+    <rect class="cls-72" x="808.39" y="69.16" width=".97" height=".89"/>
+    <rect class="cls-72" x="808.39" y="71.09" width=".97" height=".91"/>
+    <polygon class="cls-72" points="810.76 72 811.29 72 811.29 69 811.81 69 811.81 68.21 811.29 68.21 811.29 66.87 811.81 66.87 811.81 65.83 810.76 65.83 810.76 72"/>
+    <rect class="cls-72" x="813.21" y="65.83" width=".89" height="1.04"/>
+    <rect class="cls-72" x="813.21" y="68.21" width=".89" height=".79"/>
+    <path class="cls-72" d="M786.5,52.5h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h2.56v1.06h-2.56v.89h10.81v-20.67h-10.81v1.16ZM793.6,52.5h2.88v1.06h-2.88v-1.06ZM793.6,54.45h2.88v1.06h-2.88v-1.06ZM793.6,56.4h2.88v1.06h-2.88v-1.06ZM793.6,58.35h2.88v1.06h-2.88v-1.06ZM793.6,60.3h2.88v1.06h-2.88v-1.06ZM793.6,62.25h2.88v1.06h-2.88v-1.06ZM793.6,64.2h2.88v1.06h-2.88v-1.06ZM793.6,66.15h2.88v1.06h-2.88v-1.06ZM793.6,68.1h2.88v1.06h-2.88v-1.06ZM793.6,70.05h2.88v1.06h-2.88v-1.06ZM789.89,52.5h2.88v1.06h-2.88v-1.06ZM789.89,54.45h2.88v1.06h-2.88v-1.06ZM789.89,56.4h2.88v1.06h-2.88v-1.06ZM789.89,58.35h2.88v1.06h-2.88v-1.06ZM789.89,60.3h2.88v1.06h-2.88v-1.06ZM789.89,62.25h2.88v1.06h-2.88v-1.06ZM789.89,64.2h2.88v1.06h-2.88v-1.06ZM789.89,66.15h2.88v1.06h-2.88v-1.06ZM789.89,68.1h2.88v1.06h-2.88v-1.06ZM789.89,70.05h2.88v1.06h-2.88v-1.06Z"/>
+    <path class="cls-72" d="M774.21,72h11.97v-20.67h-11.97v20.67ZM782.47,52.5h2.88v1.06h-2.88v-1.06ZM782.47,54.45h2.88v1.06h-2.88v-1.06ZM782.47,56.4h2.88v1.06h-2.88v-1.06ZM782.47,58.35h2.88v1.06h-2.88v-1.06ZM782.47,60.3h2.88v1.06h-2.88v-1.06ZM782.47,62.25h2.88v1.06h-2.88v-1.06ZM782.47,64.2h2.88v1.06h-2.88v-1.06ZM782.47,66.15h2.88v1.06h-2.88v-1.06ZM782.47,68.1h2.88v1.06h-2.88v-1.06ZM782.47,70.05h2.88v1.06h-2.88v-1.06ZM778.76,52.5h2.88v1.06h-2.88v-1.06ZM778.76,54.45h2.88v1.06h-2.88v-1.06ZM778.76,56.4h2.88v1.06h-2.88v-1.06ZM778.76,58.35h2.88v1.06h-2.88v-1.06ZM778.76,60.3h2.88v1.06h-2.88v-1.06ZM778.76,62.25h2.88v1.06h-2.88v-1.06ZM778.76,64.2h2.88v1.06h-2.88v-1.06ZM778.76,66.15h2.88v1.06h-2.88v-1.06ZM778.76,68.1h2.88v1.06h-2.88v-1.06ZM778.76,70.05h2.88v1.06h-2.88v-1.06ZM775.05,52.5h2.88v1.06h-2.88v-1.06ZM775.05,54.45h2.88v1.06h-2.88v-1.06ZM775.05,56.4h2.88v1.06h-2.88v-1.06ZM775.05,58.35h2.88v1.06h-2.88v-1.06ZM775.05,60.3h2.88v1.06h-2.88v-1.06ZM775.05,62.25h2.88v1.06h-2.88v-1.06ZM775.05,64.2h2.88v1.06h-2.88v-1.06ZM775.05,66.15h2.88v1.06h-2.88v-1.06ZM775.05,68.1h2.88v1.06h-2.88v-1.06ZM775.05,70.05h2.88v1.06h-2.88v-1.06Z"/>
+    <path class="cls-72" d="M814.94,40.43v-.43h-2.57v.43h-2.23v23.45h7.04v-23.45h-2.23ZM814.51,63.1h-1.72v-1.59h1.72v1.59ZM814.51,61.08h-1.72v-1.59h1.72v1.59ZM814.51,59.06h-1.72v-1.6h1.72v1.6ZM814.51,57.04h-1.72v-1.6h1.72v1.6ZM814.51,55.01h-1.72v-1.59h1.72v1.59ZM814.51,52.99h-1.72v-1.59h1.72v1.59ZM814.51,50.97h-1.72v-1.6h1.72v1.6ZM814.51,48.95h-1.72v-1.6h1.72v1.6ZM814.51,46.93h-1.72v-2.68h1.72v2.68Z"/>
+    <path class="cls-72" d="M820.39,65.83h-.09s0,.32,0,.32h2.41v1.06h-2.41s0,.89,0,.89h2.41v1.06h-2.41s0,.89,0,.89h2.41v1.06h-2.41s0,.89,0,.89h5.8s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-1.36,0-1.36h-8.61s0,1.36,0,1.36h1.51v1.06h-1.51s0,.89,0,.89h1.51v1.06h-1.51s0,.89,0,.89h1.51v1.06h-1.51s0,.89,0,.89h1.51v1.06h-1.51s0,.89,0,.89h1.51v1.06h-1.51s0,.89,0,.89h1.51v1.06h-1.51s0,.89,0,.89h1.51v1.06h-1.51s0,.57,0,.57h2.9v.32s2.32,0,2.32,0v1.06h-2.32s0,.57,0,.57ZM822.71,51.61h-2.88v-1.06h2.88v1.06ZM822.71,53.56h-2.88v-1.06h2.88v1.06ZM822.71,55.51h-2.88v-1.06h2.88v1.06ZM822.71,57.46h-2.88v-1.06h2.88v1.06ZM822.71,59.41h-2.88v-1.06h2.88v1.06ZM822.71,61.36h-2.88v-1.06h2.88v1.06ZM822.71,63.31h-2.88v-1.06h2.88v1.06Z"/>
+    <path class="cls-72" d="M826.42,51.61h0v.89s0,1.95,0,1.95v1.95s0,1.95,0,1.95v1.95s0,1.95,0,1.95v1.95s0,1.95,0,1.95v1.95s0,1.95,0,1.95v1.95s3.24,0,3.24,0v-.89s-.53,0-.53,0v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.53s0-.89,0-.89h-.53v-1.06h.85v.46s.93,0,.93,0v-.46s0-.89,0-.89v-1.06s0-1.21,0-1.21h-4.5s0,1.21,0,1.21v1.06s0,.89,0,.89v1.06ZM829.14,48.59h.85v1.06h-.85v-1.06ZM827.36,70.05h.85v1.06h-.85v-1.06ZM827.36,68.1h.85v1.06h-.85v-1.06ZM827.36,66.15h.85v1.06h-.85v-1.06ZM827.36,64.2h.85v1.06h-.85v-1.06ZM827.36,62.25h.85v1.06h-.85v-1.06ZM827.36,60.3h.85v1.06h-.85v-1.06ZM827.36,58.35h.85v1.06h-.85v-1.06ZM827.36,56.4h.85v1.06h-.85v-1.06ZM827.36,54.45h.85v1.06h-.85v-1.06ZM827.36,52.5h.85v1.06h-.85v-1.06ZM827.36,50.54h.85v1.06h-.85v-1.06ZM827.36,48.59h.85v1.06h-.85v-1.06Z"/>
+    <rect class="cls-72" x="817.93" y="65.83" width=".97" height=".32"/>
+    <rect class="cls-72" x="817.93" y="67.21" width=".97" height=".89"/>
+    <rect class="cls-72" x="817.93" y="69.16" width=".97" height=".89"/>
+    <rect class="cls-72" x="817.93" y="71.09" width=".97" height=".91"/>
+    <polygon class="cls-72" points="816.54 72 816.01 72 816.01 69 815.49 69 815.49 68.21 816.01 68.21 816.01 66.87 815.49 66.87 815.49 65.83 816.54 65.83 816.54 72"/>
+    <path class="cls-72" d="M840.8,51.33h-10.81s0,1.16,0,1.16v1.95s0,1.95,0,1.95v1.95s0,1.95,0,1.95v1.95s0,1.95,0,1.95v1.95s0,1.95,0,1.95v1.95s0,1.95,0,1.95h10.81s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-.89,0-.89h-2.56v-1.06h2.56s0-1.16,0-1.16ZM833.7,53.56h-2.88v-1.06h2.88v1.06ZM833.7,55.51h-2.88v-1.06h2.88v1.06ZM833.7,57.46h-2.88v-1.06h2.88v1.06ZM833.7,59.41h-2.88v-1.06h2.88v1.06ZM833.7,61.36h-2.88v-1.06h2.88v1.06ZM833.7,63.31h-2.88v-1.06h2.88v1.06ZM833.7,65.26h-2.88v-1.06h2.88v1.06ZM833.7,67.21h-2.88v-1.06h2.88v1.06ZM833.7,69.16h-2.88v-1.06h2.88v1.06ZM833.7,71.11h-2.88v-1.06h2.88v1.06ZM837.41,53.56h-2.88v-1.06h2.88v1.06ZM837.41,55.51h-2.88v-1.06h2.88v1.06ZM837.41,57.46h-2.88v-1.06h2.88v1.06ZM837.41,59.41h-2.88v-1.06h2.88v1.06ZM837.41,61.36h-2.88v-1.06h2.88v1.06ZM837.41,63.31h-2.88v-1.06h2.88v1.06ZM837.41,65.26h-2.88v-1.06h2.88v1.06ZM837.41,67.21h-2.88v-1.06h2.88v1.06ZM837.41,69.16h-2.88v-1.06h2.88v1.06ZM837.41,71.11h-2.88v-1.06h2.88v1.06Z"/>
+    <path class="cls-72" d="M853.09,51.33h-11.97s0,20.67,0,20.67h11.97s0-20.67,0-20.67ZM844.83,53.56h-2.88v-1.06h2.88v1.06ZM844.83,55.51h-2.88v-1.06h2.88v1.06ZM844.83,57.46h-2.88v-1.06h2.88v1.06ZM844.83,59.41h-2.88v-1.06h2.88v1.06ZM844.83,61.36h-2.88v-1.06h2.88v1.06ZM844.83,63.31h-2.88v-1.06h2.88v1.06ZM844.83,65.26h-2.88v-1.06h2.88v1.06ZM844.83,67.21h-2.88v-1.06h2.88v1.06ZM844.83,69.16h-2.88v-1.06h2.88v1.06ZM844.83,71.11h-2.88v-1.06h2.88v1.06ZM848.54,53.56h-2.88v-1.06h2.88v1.06ZM848.54,55.51h-2.88v-1.06h2.88v1.06ZM848.54,57.46h-2.88v-1.06h2.88v1.06ZM848.54,59.41h-2.88v-1.06h2.88v1.06ZM848.54,61.36h-2.88v-1.06h2.88v1.06ZM848.54,63.31h-2.88v-1.06h2.88v1.06ZM848.54,65.26h-2.88v-1.06h2.88v1.06ZM848.54,67.21h-2.88v-1.06h2.88v1.06ZM848.54,69.16h-2.88v-1.06h2.88v1.06ZM848.54,71.11h-2.88v-1.06h2.88v1.06ZM852.25,53.56h-2.88v-1.06h2.88v1.06ZM852.25,55.51h-2.88v-1.06h2.88v1.06ZM852.25,57.46h-2.88v-1.06h2.88v1.06ZM852.25,59.41h-2.88v-1.06h2.88v1.06ZM852.25,61.36h-2.88v-1.06h2.88v1.06ZM852.25,63.31h-2.88v-1.06h2.88v1.06ZM852.25,65.26h-2.88v-1.06h2.88v1.06ZM852.25,67.21h-2.88v-1.06h2.88v1.06ZM852.25,69.16h-2.88v-1.06h2.88v1.06ZM852.25,71.11h-2.88v-1.06h2.88v1.06Z"/>
+  </g>
+  <text class="cls-77" transform="translate(774.21 20)"><tspan class="cls-132"><tspan class="cls-229" x="0" y="0">НА</tspan><tspan class="cls-32" x="11.2" y="0">Ц</tspan><tspan class="cls-135" x="17.04" y="0">ІО</tspan><tspan class="cls-93" x="25.24" y="0">Н</tspan><tspan class="cls-66" x="31.06" y="0">А</tspan><tspan class="cls-165" x="36.75" y="0">Л</tspan><tspan class="cls-242" x="42.25" y="0">Ь</tspan><tspan class="cls-214" x="47.23" y="0">НИ</tspan><tspan x="58.67" y="0">Й </tspan><tspan class="cls-233" x="66.31" y="0">У</tspan><tspan class="cls-52" x="71.24" y="0">НІ</tspan><tspan class="cls-254" x="79.13" y="0">В</tspan><tspan class="cls-145" x="84.37" y="0">Е</tspan><tspan class="cls-174" x="88.99" y="0">Р</tspan><tspan class="cls-88" x="94.15" y="0">С</tspan><tspan class="cls-229" x="99.19" y="0">ИТ</tspan><tspan class="cls-186" x="109.33" y="0">Е</tspan><tspan x="114.21" y="0">Т</tspan></tspan><tspan class="cls-132"><tspan class="cls-145" x="0" y="7">ІМЕН</tspan><tspan x="19.21" y="7">І </tspan><tspan class="cls-193" x="23.31" y="7">В</tspan><tspan x="28.62" y="7">. </tspan><tspan class="cls-131" x="32.1" y="7">Н</tspan><tspan x="37.92" y="7">. </tspan><tspan class="cls-280" x="41.39" y="7">К</tspan><tspan class="cls-193" x="46.74" y="7">А</tspan><tspan class="cls-44" x="52.13" y="7">Р</tspan><tspan class="cls-155" x="56.88" y="7">А</tspan><tspan class="cls-27" x="62.53" y="7">З</tspan><tspan class="cls-145" x="66.98" y="7">І</tspan><tspan class="cls-93" x="69.16" y="7">Н</tspan><tspan x="74.98" y="7">А</tspan></tspan><tspan class="cls-264"><tspan class="cls-274" x="0" y="12">N</tspan><tspan class="cls-119" x="3.34" y="12">A</tspan><tspan class="cls-26" x="6.12" y="12">TI</tspan><tspan class="cls-168" x="9.88" y="12">O</tspan><tspan class="cls-274" x="13.32" y="12">NA</tspan><tspan x="19.68" y="12">L </tspan><tspan class="cls-219" x="23.13" y="12">UN</tspan><tspan class="cls-100" x="29.66" y="12">IV</tspan><tspan class="cls-99" x="33.94" y="12">E</tspan><tspan class="cls-237" x="36.64" y="12">RS</tspan><tspan class="cls-46" x="42.23" y="12">I</tspan><tspan class="cls-167" x="43.55" y="12">T</tspan><tspan x="46.18" y="12">Y </tspan><tspan class="cls-215" x="49.85" y="12">«</tspan><tspan class="cls-89" x="52.02" y="12">V</tspan><tspan x="54.72" y="12">. </tspan><tspan class="cls-220" x="56.7" y="12">N</tspan><tspan x="60.09" y="12">. </tspan><tspan class="cls-167" x="62.07" y="12">K</tspan><tspan class="cls-100" x="65.23" y="12">A</tspan><tspan class="cls-40" x="68.25" y="12">RA</tspan><tspan class="cls-6" x="74.5" y="12">Z</tspan><tspan class="cls-33" x="77.17" y="12">I</tspan><tspan class="cls-201" x="78.46" y="12">N</tspan><tspan x="81.78" y="12">»</tspan></tspan></text>
+  <g>
+    <path class="cls-72" d="M664.72,51.81v-10.28c0-.72-.9-1.54-1.39-1.54l-.09.94c-2.78-.34-4.83.37-5.78,2.64l-.43-.12v8.47c-3.16.28-6.41-.39-7.37-.68v12.93l-.63.16v-12.13c-3.34-.74-6.75-.7-6.75-.7v12.56c.05,0,.11,0,.16,0,.06,0,.11,0,.17,0,.13,0,.25,0,.38,0,.19,0,.39,0,.59,0,1.26.02,3.53.12,4.61.58l.17.07v.73h2.18v2.16h-2.18v.83h2.18v2.17h-5.03v-2.17h2.16c-.11-.1-.22-.19-.33-.28-.03-.03-.07-.05-.1-.08-1.94-1.47-4.38-1.64-5.42-1.64-1.25,0-2.2.22-2.49.45l-.12.09c.21.72,1.11,1.46,2.26,1.46h3.31v2.17h-4.88v-2.17h.32c-.43-.2-.78-.5-1.01-.83h-.6v-2.16h.27v-1.1l.22-.04c.52-.1,1.46-.18,2.54-.22v-1.76c-.13,0-.27-.02-.4-.03v-9.05c.13.02.26.03.4.05v-1.37c-4-.34-7.27-.69-7.33,1.02v11.34c.29.68,2.21,1.16,3.32,1.16h0v2.99h1.53v2.17h-1.22v1.4h29.55v-3.88h4.7v3.88h1.25v-3.88h.77v-16.3h-9.5ZM643.73,61.91l-.15.27-.96-.04v-9.63c.25,0,.63,0,1.12,0v9.39ZM644.94,59.72l-1.11,2v-9.19c.33.01.69.03,1.11.07v7.13ZM646.15,57.54l-1.11,2v-6.94c.34.03.71.07,1.11.12v4.82ZM647.35,55.38l-1.09,1.97v-4.62c.35.04.71.1,1.09.16v2.49ZM647.46,55.19v-2.28c.37.06.75.14,1.14.22l-1.14,2.06ZM640.1,53.11c.33.03.68.07,1.05.12v9.05c-.36-.03-.71-.05-1.05-.06v-9.11ZM638.95,53.01c.33.02.68.05,1.05.08v9.11c-.36-.02-.71-.03-1.05-.04v-9.16ZM635.41,62.34c-.48.08-.81.18-.97.31v-8.76c.15-.26.46-.49.97-.65v9.1ZM636.55,62.21c-.39.03-.74.06-1.04.11v-9.12c.29-.08.63-.14,1.04-.18v9.19ZM637.69,62.17c-.37,0-.72.02-1.04.04v-9.19c.31-.03.65-.04,1.04-.04v9.2ZM637.8,62.17v-9.2c.32,0,.67.01,1.04.03v9.17c-.37,0-.71,0-1.04,0ZM655.14,52.95c.31,0,.63,0,.97-.02v9.21c-.31.04-.64.07-.97.1v-9.29ZM654.02,52.93c.32.01.66.02,1.01.02v9.3c-.34.02-.68.03-1.01.03v-9.35ZM652.91,52.86c.31.03.65.05,1.01.06v9.35c-.35,0-.69,0-1.01-.02v-9.4ZM651.79,52.74c.31.05.64.09,1.01.12v9.41c-.36-.02-.7-.04-1.01-.06v-9.46ZM650.64,52.52c.3.07.65.14,1.05.2v9.47c-.44-.04-.81-.09-1.05-.14v-9.53ZM656.47,70.6h-5.2v-2.17h5.2v2.17ZM656.47,67.6h-5.2v-2.16h5.2v2.16ZM658.44,70.6h-.39v-3.37h-.46v-22.19c.21-.47.48-.92.85-1.31v26.87ZM659.46,70.6h-.92v-26.97c.26-.25.56-.47.92-.65v27.62ZM660.44,67.24h-.87v-24.31c.26-.12.55-.23.87-.3v24.61ZM661.49,59.06l-.79,8.18h-.16v-24.64c.29-.07.61-.11.95-.13v16.59ZM662.5,48.64l-.9,9.35v-15.52c.28-.02.58-.02.9,0v6.17ZM662.6,47.55v-5.08c.16,0,.32.02.49.04l-.49,5.04ZM671.01,54.02h1.14v3.44h-1.14v-3.44ZM671.01,58.67h1.14v3.61h-1.14v-3.61ZM669.77,54.02h1.14v3.44h-1.14v-3.44ZM669.77,58.67h1.14v3.61h-1.14v-3.61ZM668.52,54.02h1.14v3.44h-1.14v-3.44ZM668.52,58.67h1.14v3.61h-1.14v-3.61ZM667.27,54.02h1.14v3.44h-1.14v-3.44ZM667.27,58.67h1.14v3.61h-1.14v-3.61ZM666.02,54.02h1.14v3.44h-1.14v-3.44ZM666.02,58.67h1.14v3.61h-1.14v-3.61ZM664.72,54.02h1.2v3.44h-1.2v-3.44ZM664.72,58.67h1.2v3.61h-1.2v-3.61ZM666.69,70.6h-1.96v-2.49h1.96v2.49ZM673.46,66.79h-8.74v-2.23h8.74v2.23ZM673.46,62.28h-1.2v-3.61h1.2v3.61ZM673.46,57.46h-1.2v-3.44h1.2v3.44Z"/>
+    <path class="cls-72" d="M648.08,64.89v3.54h0c-2.93-2.89-8.01-2.45-8.91-1.77v-2.1c.59-.11,1.77-.2,3.11-.23.11,0,.22,0,.34,0,.32,0,.64,0,.96,0,1.81.02,3.63.18,4.5.56Z"/>
+    <path class="cls-72" d="M639.37,66.55s-.09.04-.12.07c.04-.02.08-.04.12-.07Z"/>
+  </g>
+  <text class="cls-77" transform="translate(634.33 20)"><tspan class="cls-132"><tspan class="cls-229" x="0" y="0">П</tspan><tspan class="cls-66" x="5.82" y="0">А</tspan><tspan class="cls-258" x="11.52" y="0">ЛА</tspan><tspan x="22.52" y="0">Ц </tspan><tspan class="cls-173" x="30.2" y="0">С</tspan><tspan class="cls-272" x="35.56" y="0">Т</tspan><tspan class="cls-25" x="40.16" y="0">У</tspan><tspan class="cls-241" x="44.85" y="0">Д</tspan><tspan class="cls-145" x="50.51" y="0">Е</tspan><tspan class="cls-225" x="55.13" y="0">НТ</tspan><tspan class="cls-52" x="65.24" y="0">І</tspan><tspan class="cls-184" x="67.42" y="0">В</tspan></tspan><tspan class="cls-264"><tspan class="cls-208" x="0" y="5">S</tspan><tspan class="cls-100" x="2.63" y="5">T</tspan><tspan class="cls-33" x="5.08" y="5">U</tspan><tspan class="cls-215" x="8.3" y="5">D</tspan><tspan class="cls-99" x="11.68" y="5">E</tspan><tspan class="cls-26" x="14.38" y="5">N</tspan><tspan class="cls-200" x="17.72" y="5">T</tspan><tspan class="cls-113" x="20.19" y="5">S </tspan><tspan class="cls-3" x="23.75" y="5">P</tspan><tspan class="cls-100" x="26.55" y="5">A</tspan><tspan class="cls-149" x="29.57" y="5">L</tspan><tspan x="32.22" y="5">A</tspan><tspan class="cls-14" x="35.15" y="5">C</tspan><tspan x="38.06" y="5">E</tspan></tspan></text>
+</svg>
