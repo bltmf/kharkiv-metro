@@ -345,48 +345,40 @@
                 </div>
             </div>
 
-            <div class="env-full-band env-band-car">
-                <div class="env-car-wrap">
-                    <div class="mock-led" aria-hidden="true"></div>
-                    <div class="mock-door-strip">
-                        <img id="mockStripImg" src="assets/strip-hzl-2.webp" loading="lazy" alt="Наддверна схема у вагоні метро">
-                    </div>
-                    <div class="mock-car-lower">
-                        <div class="mock-doors" aria-hidden="true">
-                            <div class="mock-leaf">
-                                <div class="mock-door-glass"></div>
-                                <div class="mock-door-accent"></div>
-                            </div>
-                            <div class="mock-leaf">
-                                <div class="mock-door-glass"></div>
-                                <div class="mock-door-accent"></div>
-                            </div>
-                        </div>
-                        <div class="mock-window-col">
-                            <div class="mock-window">
-                                <div class="mock-window-sticker">
-                                    <img src="assets/map-dark.webp" loading="lazy" alt="Темна віконна схема на склі вагона">
-                                </div>
-                                <div class="sheen" aria-hidden="true"></div>
-                            </div>
-                            <div class="mock-rail" aria-hidden="true"></div>
-                            <div class="mock-seat" aria-hidden="true"></div>
+            <div class="scroll-track track-train-carousel" id="trainCarousel">
+                <div class="sticky-stage train-carousel-sticky" id="trainCarouselSticky">
+                    <div class="train-carousel-viewport">
+                        <div class="train-carousel-track" id="trainCarouselTrack">
+                            <figure class="train-slide" data-train-slide="0">
+                                <img src="assets/car-ezh3.webp" alt="Салон поїзда Еж3 Холодногірсько-Заводської лінії з наддверною та віконною схемами">
+                            </figure>
+                            <figure class="train-slide" data-train-slide="1">
+                                <img src="assets/car-817036.webp" alt="Салон поїзда 81-7036 Салтівської лінії з наддверною та віконною схемами">
+                            </figure>
+                            <figure class="train-slide" data-train-slide="2">
+                                <img src="assets/car-817182.webp" alt="Салон поїзда 81-718.2 Олексіївської лінії з наддверною та віконною схемами">
+                            </figure>
                         </div>
                     </div>
-                </div>
 
-                <div class="frost-panel env-float-caption">
-                    <h2 class="h-stage" style="font-size: clamp(22px, 2.2vw, 32px);">
-                        <span class="tone-muted">У салоні поїзда:</span><br>
-                        <span class="tone-bright">двері та темне вікно.</span>
-                    </h2>
-                    <p style="margin-top:8px; font-size:14.5px; color:#B4BBC3;">
-                        Перемкни гілку, щоб приміряти наддверну схему у вагоні:
-                    </p>
-                    <div class="car-line-mini" aria-label="Вибір лінії у вагоні">
-                        <button class="is-active" type="button" data-mock-line="hzl" style="background:var(--red)" title="Холодногірсько-Заводська">1</button>
-                        <button type="button" data-mock-line="sl" style="background:var(--blue)" title="Салтівська">2</button>
-                        <button type="button" data-mock-line="al" style="background:var(--green-dark)" title="Олексіївська">3</button>
+                    <div class="frost-panel train-float-caption">
+                        <h2 class="h-stage" style="font-size: clamp(22px, 2.2vw, 32px);">
+                            <span class="tone-muted">У салоні поїзда:</span><br>
+                            <span class="tone-bright">двері та темне вікно.</span>
+                        </h2>
+                        <div class="train-caption-meta">
+                            <span class="train-line-dot" id="trainLineDot" style="background:var(--red)" aria-hidden="true"></span>
+                            <span class="train-model-label" id="trainModelLabel">Холодногірсько-Заводська лінія · Вагон Еж3</span>
+                        </div>
+                    </div>
+
+                    <div class="cinema-hud">
+                        <div class="hud-chips" aria-label="Склади рухомого складу Харківського метро">
+                            <button class="chip-btn is-active" type="button" data-train-step="0">Лінія 1 · Еж3</button>
+                            <button class="chip-btn" type="button" data-train-step="1">Лінія 2 · 81-7036</button>
+                            <button class="chip-btn" type="button" data-train-step="2">Лінія 3 · 81-718.2</button>
+                        </div>
+                        <div class="hud-status" id="trainStatus">ХЗЛ · Вагон Еж3</div>
                     </div>
                 </div>
             </div>

@@ -880,112 +880,92 @@ a {
     pointer-events: none;
 }
 
-.env-band-car {
-    border-top: 1px solid var(--hairline);
-    background: linear-gradient(180deg, #DCE2E6 0%, #C4CDD4 52%, #AFB9C2 100%);
-    padding: 40px var(--pad-x) 0;
-    flex-direction: column;
-    justify-content: flex-start;
-}
 .env-float-caption {
     position: absolute;
     left: var(--pad-x);
     bottom: 32px;
     z-index: 10;
 }
-.env-car-wrap {
-    width: min(1220px, 100%);
-    flex: 1;
+
+/* Scroll-driven 3-train photorealistic interior carousel (Еж3 -> 81-7036 -> 81-718.2) */
+.track-train-carousel {
+    position: relative;
+    height: 300vh;
+    border-top: 1px solid var(--hairline);
+    background: #07090B;
+}
+.train-carousel-sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    background: #07090B;
+    overflow: hidden;
+}
+.train-carousel-viewport {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
     display: flex;
-    flex-direction: column;
-    margin-inline: auto;
+    align-items: center;
 }
-.mock-led {
-    height: 7px;
-    width: 68%;
-    margin: 0 auto 20px;
-    background: #FFFFFF;
-    box-shadow: 0 4px 28px rgba(255,255,255,0.95);
-}
-.mock-door-strip {
-    background: #14181C;
-    padding: 8px;
-    margin-bottom: 20px;
-    box-shadow: 0 12px 28px rgba(0,0,0,0.22);
-}
-.mock-door-strip img { width: 100%; background: #FFFFFF; }
-.mock-car-lower {
-    flex: 1;
-    display: grid;
-    grid-template-columns: 0.94fr 1.06fr;
-    gap: 24px;
-    min-height: 460px;
-}
-.mock-doors {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6px;
-    background: #1F242A;
-    padding: 8px 8px 0;
-}
-.mock-leaf {
-    background: linear-gradient(180deg, #C2CBD2, #99A4AE);
-    padding: 20px 16px 0;
+.train-carousel-track {
     display: flex;
-    flex-direction: column;
+    height: 100%;
+    will-change: transform;
 }
-.mock-door-glass {
-    height: 255px;
-    border-radius: 12px;
-    background: linear-gradient(145deg, #0E1419, #080B0E);
-    border: 5px solid #262C32;
-}
-.mock-door-accent {
-    height: 6px;
-    margin-top: 24px;
-    background: var(--red);
-    transition: background 0.35s ease;
-}
-.mock-window-col { display: flex; flex-direction: column; padding-top: 8px; }
-.mock-window {
-    height: 365px;
-    border-radius: 16px;
-    background: radial-gradient(circle at 35% 30%, #192128, #070A0D 78%);
-    border: 7px solid #262C32;
+.train-slide {
+    flex: none;
+    width: 100vw;
+    height: 100%;
+    margin: 0;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 18px;
-    position: relative;
+    background: #07090B;
     overflow: hidden;
 }
-.mock-window-sticker {
-    width: min(296px, 82%);
-    aspect-ratio: 1 / 1;
-    padding: 8px;
-    background: rgba(0,0,0,0.88);
+.train-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 48% 48%;
+    display: block;
+    user-select: none;
 }
-.mock-window-sticker img { width: 100%; height: 100%; }
-.mock-rail {
-    height: 10px;
-    margin-top: 20px;
-    border-radius: 5px;
-    background: linear-gradient(180deg, #F5F7F9, #8C97A0 60%, #5E6971);
+/* Subtle bottom gradient vignette so bottom-left frosted card & HUD always read effortlessly */
+.train-slide::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 30%;
+    background: linear-gradient(180deg, transparent 0%, rgba(5, 6, 7, 0.72) 100%);
+    pointer-events: none;
 }
-.mock-seat {
-    margin-top: auto;
-    height: 92px;
-    background: linear-gradient(180deg, #1E3D52, #112432);
-    border-radius: 12px 12px 0 0;
+.train-float-caption {
+    position: absolute;
+    left: var(--pad-x);
+    bottom: 78px;
+    z-index: 12;
+    max-width: min(440px, calc(100vw - var(--pad-x) * 2));
 }
-.car-line-mini { display: inline-flex; gap: 8px; margin-top: 14px; }
-.car-line-mini button {
-    width: 30px; height: 30px; border-radius: 50%;
-    font-size: 13px; font-weight: 700; color: #FFFFFF;
-    opacity: 0.45; transition: opacity 0.2s ease, transform 0.2s ease;
+.train-caption-meta {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #D2D8DE;
 }
-.car-line-mini button.is-active,
-.car-line-mini button:hover { opacity: 1; transform: scale(1.08); }
+.train-line-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex: none;
+    transition: background 0.3s ease;
+}
 
 /* ==========================================================================
    7. DESIGN NOTES ACCORDION
@@ -1095,6 +1075,15 @@ a {
 /* ==========================================================================
    RESPONSIVE
    ========================================================================== */
+@media (max-aspect-ratio: 11/9) {
+    .train-slide img {
+        height: auto;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+    }
+}
+
 @media (max-width: 960px) {
     .nav-links { display: none; }
     .spec-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1103,11 +1092,14 @@ a {
     .morph-bottom-card,
     .doors-head-item,
     .faq-grid,
-    .footer-grid,
-    .mock-car-lower { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
     .morph-bottom-inner { min-height: 170px; }
     .doors-head-inner { min-height: 160px; }
-    .mock-doors { display: none; }
+    .train-float-caption {
+        top: 74px;
+        bottom: auto;
+        padding: 14px 16px;
+    }
     .hero-map-layer { width: 120vw; height: 120vw; right: -28vw; top: 56px; opacity: 0.48; }
     .hud-status { display: none; }
     .env-float-caption { position: relative; left: 0; bottom: 0; margin-top: 24px; width: 100%; }

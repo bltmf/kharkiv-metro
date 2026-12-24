@@ -536,29 +536,83 @@
         // 4. Doors (horizontal 3-line slider + seamless zoom from Line 3 -> skyline panorama)
         const dp = trackProgress(doorsTrack);
         updateDoorsCinema(dp);
+
+        // 5. Train Interior Photorealistic Carousel (Еж3 -> 81-7036 -> 81-718.2)
+        const tp = trackProgress(trainCarousel);
+        updateTrainCarousel(tp);
     }
+
+    // =========================================================================
+    // 7. SCROLL-DRIVEN 3-TRAIN INTERIOR CAROUSEL (Еж3 -> 81-7036 -> 81-718.2)
+    // =========================================================================
+    const trainCarousel = document.getElementById('trainCarousel');
+    const trainCarouselTrack = document.getElementById('trainCarouselTrack');
+    const trainLineDot = document.getElementById('trainLineDot');
+    const trainModelLabel = document.getElementById('trainModelLabel');
+    const trainStatus = document.getElementById('trainStatus');
+    const trainBtns = [...document.querySelectorAll('[data-train-step]')];
+    let currentTrainStep = -1;
+
+    const trainMeta = [
+        { color: '#D32C33', label: 'Холодногірсько-Заводська лінія · Вагон Еж3', status: 'ХЗЛ · Вагон Еж3' },
+        { color: '#0D79AF', label: 'Салтівська лінія · Вагон 81-7036', status: 'Салтівська · Вагон 81-7036' },
+        { color: '#00914D', label: 'Олексіївська лінія · Вагон 81-718.2', status: 'Олексіївська · Вагон 81-718.2' }
+    ];
+
+    function applyTrainMeta(idx) {
+        if (idx === currentTrainStep) return;
+        currentTrainStep = idx;
+        const m = trainMeta[idx];
+        if (!m) return;
+        if (trainLineDot) trainLineDot.style.background = m.color;
+        if (trainModelLabel) trainModelLabel.textContent = m.label;
+        if (trainStatus) trainStatus.textContent = m.status;
+        trainBtns.forEach((b, i) => b.classList.toggle('is-active', i === idx));
+    }
+
+    function smoothstep(t) {
+        const x = clamp01(t);
+        return x * x * (3 - 2 * x);
+    }
+
+    function updateTrainCarousel(tp) {
+        if (!trainCarouselTrack) return;
+        const vw = window.innerWidth;
+
+        // Smooth scroll-linked horizontal slide with gentle dwell plateaus at each train:
+        // 0.00..0.14 -> hold Slide 0 (Еж3)
+        // 0.14..0.42 -> smooth slide 0 -> 1
+        // 0.42..0.58 -> hold Slide 1 (81-7036)
+        // 0.58..0.86 -> smooth slide 1 -> 2
+        // 0.86..1.00 -> hold Slide 2 (81-718.2)
+        let pos = 0;
+        if (tp <= 0.14) {
+            pos = 0;
+        } else if (tp < 0.42) {
+            pos = smoothstep((tp - 0.14) / 0.28);
+        } else if (tp <= 0.58) {
+            pos = 1;
+        } else if (tp < 0.86) {
+            pos = 1 + smoothstep((tp - 0.58) / 0.28);
+        } else {
+            pos = 2;
+        }
+
+        if (prefersReduced) {
+            pos = tp < 0.33 ? 0 : tp < 0.67 ? 1 : 2;
+        }
+
+        trainCarouselTrack.style.transform = `translate3d(${-(pos * vw).toFixed(1)}px, 0, 0)`;
+        applyTrainMeta(pos < 0.5 ? 0 : pos < 1.5 ? 1 : 2);
+    }
+
+    trainBtns.forEach(b => b.addEventListener('click', () => {
+        const s = Number(b.dataset.trainStep);
+        scrollToTrackProgress(trainCarousel, [0.05, 0.50, 0.94][s]);
+    }));
 
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
     window.addEventListener('load', onScroll);
     onScroll();
-
-    // =========================================================================
-    // 7. ENVIRONMENT TRAIN CAR LINE SWITCHER
-    // =========================================================================
-    const mockStripImg = document.getElementById('mockStripImg');
-    const mockDoorAccents = [...document.querySelectorAll('.mock-door-accent')];
-    const mockLineBtns = [...document.querySelectorAll('[data-mock-line]')];
-    const mockConfig = {
-        hzl: { src: 'assets/strip-hzl-2.webp', color: '#D32C33' },
-        sl:  { src: 'assets/strip-sl-1.webp',  color: '#0D79AF' },
-        al:  { src: 'assets/strip-al-1.webp',  color: '#00914D' }
-    };
-    mockLineBtns.forEach(b => b.addEventListener('click', () => {
-        const c = mockConfig[b.dataset.mockLine];
-        if (!c) return;
-        mockLineBtns.forEach(x => x.classList.toggle('is-active', x === b));
-        if (mockStripImg) mockStripImg.src = c.src;
-        mockDoorAccents.forEach(a => { a.style.background = c.color; });
-    }));
 })();
