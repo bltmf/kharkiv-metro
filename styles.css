@@ -678,10 +678,10 @@ a {
 }
 
 /* ==========================================================================
-   4. LOBBY MAP: EXACT #FDFDF3 BACKGROUND + 5 RICH CHAPTERS + WIDE SPOTLIGHT
+   4. LOBBY MAP: 4 CHAPTERS + WIDE SPOTLIGHT
    ========================================================================== */
 .track-lobby {
-    height: 540vh;
+    height: 440vh;
 }
 .lobby-sticky {
     background: var(--lobby-bg);
@@ -858,26 +858,66 @@ a {
 }
 .env-band-lobby {
     background:
-        linear-gradient(180deg, rgba(255,248,236,0.14) 0%, transparent 24%),
-        repeating-linear-gradient(90deg, rgba(255,255,255,0.03) 0 1px, transparent 1px 112px),
-        repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 76px),
-        linear-gradient(160deg, #2B2F34 0%, #181B1F 55%, #0F1114 100%);
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.028) 0 1px, transparent 1px 112px),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.032) 0 1px, transparent 1px 76px),
+        linear-gradient(160deg, #272B30 0%, #171A1E 56%, #0E1013 100%);
     padding: clamp(90px, 10vh, 130px) var(--pad-x) 80px;
 }
-.env-lightbox {
+.env-wall-frame {
     width: min(74vh, 720px, 92vw);
     aspect-ratio: 1 / 1;
     padding: 14px;
-    background: linear-gradient(145deg, #23272C, #0B0D10);
-    box-shadow: 0 40px 96px rgba(0,0,0,0.72), 0 0 60px rgba(255,250,240,0.13);
+    background: linear-gradient(145deg, #24282D, #0C0E11);
+    box-shadow:
+        0 34px 80px rgba(0,0,0,0.72),
+        0 6px 18px rgba(0,0,0,0.45),
+        inset 0 1px 0 rgba(255,255,255,0.12);
     position: relative;
 }
-.env-lightbox img { width: 100%; height: 100%; background: var(--lobby-bg); }
+.lobby-loupe-stage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--lobby-bg);
+    cursor: none;
+}
+.lobby-loupe-stage img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform-origin: 0 0;
+    will-change: transform;
+    user-select: none;
+    -webkit-user-drag: none;
+}
 .sheen {
     position: absolute;
-    inset: 0;
-    background: linear-gradient(125deg, rgba(255,255,255,0.18) 0%, transparent 45%);
+    inset: 14px;
+    background: linear-gradient(125deg, rgba(255,255,255,0.12) 0%, transparent 42%);
     pointer-events: none;
+    transition: opacity 0.35s ease;
+}
+.env-wall-frame.is-zooming .sheen {
+    opacity: 0.25;
+}
+.loupe-hint {
+    position: absolute;
+    right: 24px;
+    bottom: 24px;
+    z-index: 4;
+    padding: 6px 11px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #F3F4F6;
+    background: rgba(8, 10, 13, 0.72);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 2px;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
 }
 
 .env-float-caption {
@@ -885,6 +925,9 @@ a {
     left: var(--pad-x);
     bottom: 32px;
     z-index: 10;
+}
+.env-band-lobby .env-float-caption {
+    max-width: min(330px, 25vw);
 }
 
 /* Scroll-driven 3-train photorealistic interior carousel (Еж3 -> 81-7036 -> 81-718.2) */

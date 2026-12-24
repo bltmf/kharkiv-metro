@@ -358,27 +358,21 @@
             status: 'Повний масштаб · 100%'
         },
         {
-            // 1: Warm background #FDFDF3 & overall balance
-            transform: 'scale(1.22) translate(-4%, 6%)',
-            veil: false,
-            status: 'Теплий фон #FDFDF3 · комфорт для лайтбоксів'
-        },
-        {
-            // 2: Parks, rivers & landmarks in the central urban layer
+            // 1: Parks, rivers & landmarks in the central urban layer
             transform: 'scale(2.05) translate(16%, 4%)',
             veil: true,
             spot: { x: '60%', y: '53%', rx: '35vw', ry: '36vh' },
             status: 'Парки, річки та пам’ятки Харкова · 205%'
         },
         {
-            // 3: Station List (Icons + Names + Tram/Trolleybus — WIDE & DEAD-CENTER!)
+            // 2: Station List (Icons + Names + Tram/Trolleybus — WIDE & DEAD-CENTER!)
             transform: 'scale(1.75) translate(-22%, 5%)',
             veil: true,
             spot: { x: '59%', y: '52%', rx: '31vw', ry: '45vh' },
             status: 'Список станцій: іконки та наземний транспорт · 175%'
         },
         {
-            // 4: Lower panel (Legend + Contacts/Hours + QR Schedule — FULL WIDTH!)
+            // 3: Lower panel (Legend + Contacts/Hours + QR Schedule — FULL WIDTH!)
             transform: 'scale(1.62) translate(0%, -31%)',
             veil: true,
             spot: { x: '54%', y: '62%', rx: '46vw', ry: '26vh' },
@@ -407,7 +401,7 @@
     }
     lobbyBtns.forEach(b => b.addEventListener('click', () => {
         const s = Number(b.dataset.lobbyStep);
-        scrollToTrackProgress(lobbyTrack, [0.04, 0.27, 0.50, 0.74, 0.96][s]);
+        scrollToTrackProgress(lobbyTrack, [0.05, 0.36, 0.66, 0.96][s]);
     }));
 
     // =========================================================================
@@ -529,9 +523,9 @@
         const cp = trackProgress(carTrack);
         applyCarStep(cp < 0.34 ? 0 : cp < 0.68 ? 1 : 2);
 
-        // 3. Lobby (5 steps)
+        // 3. Lobby (4 steps)
         const lp = trackProgress(lobbyTrack);
-        applyLobbyStep(lp < 0.18 ? 0 : lp < 0.38 ? 1 : lp < 0.60 ? 2 : lp < 0.82 ? 3 : 4);
+        applyLobbyStep(lp < 0.22 ? 0 : lp < 0.48 ? 1 : lp < 0.74 ? 2 : 3);
 
         // 4. Doors (horizontal 3-line slider + seamless zoom from Line 3 -> skyline panorama)
         const dp = trackProgress(doorsTrack);
@@ -587,6 +581,121 @@
         const s = Number(b.dataset.trainStep);
         scrollToTrackProgress(trainCarousel, [0.06, 0.50, 0.94][s]);
     }));
+
+    // =========================================================================
+    // 8. INTERACTIVE LOBBY WALL-FRAME CURSOR LOUPE (300% -> 500% WHEEL ZOOM)
+    // =========================================================================
+    const lobbyFrame = document.getElementById('lobbyFrame');
+    const lobbyLoupeStage = document.getElementById('lobbyLoupeStage');
+    const lobbyLoupeImg = document.getElementById('lobbyLoupeImg');
+    const loupeHint = document.getElementById('loupeHint');
+
+    if (lobbyFrame && lobbyLoupeStage && lobbyLoupeImg) {
+        let isHover = false;
+        let rafId = 0;
+        let targetScale = 1.0;
+        let curScale = 1.0;
+        let targetX = 0.5;
+        let targetY = 0.5;
+        let curX = 0.5;
+        let curY = 0.5;
+
+        function setCursorTarget(clientX, clientY) {
+            const rect = lobbyLoupeStage.getBoundingClientRect();
+            const rawX = (clientX - rect.left) / Math.max(1, rect.width);
+            const rawY = (clientY - rect.top) / Math.max(1, rect.height);
+            // Map 4%..96% -> 0%..100% so outermost corners (QR, station list) are effortlessly reachable
+            targetX = clamp01((rawX - 0.04) / 0.92);
+            targetY = clamp01((rawY - 0.04) / 0.92);
+        }
+
+        function updateLoupeHint() {
+            if (!loupeHint) return;
+            if (!isHover) {
+                loupeHint.textContent = 'Наведіть для огляду · 300%–500%';
+            } else {
+                const pct = Math.round(targetScale * 100);
+                loupeHint.textContent = `${pct}% · коліщатко до 500%`;
+            }
+        }
+
+        function tickLoupe() {
+            const kScale = prefersReduced ? 1 : 0.14;
+            const kPos = prefersReduced ? 1 : 0.16;
+            curScale += (targetScale - curScale) * kScale;
+            curX += (targetX - curX) * kPos;
+            curY += (targetY - curY) * kPos;
+
+            const tx = -curX * (curScale - 1) * 100;
+            const ty = -curY * (curScale - 1) * 100;
+            lobbyLoupeImg.style.transform = `translate3d(${tx.toFixed(3)}%, ${ty.toFixed(3)}%, 0) scale(${curScale.toFixed(4)})`;
+
+            const done =
+                Math.abs(targetScale - curScale) < 0.001 &&
+                Math.abs(targetX - curX) < 0.0005 &&
+                Math.abs(targetY - curY) < 0.0005;
+
+            if (done) {
+                curScale = targetScale;
+                curX = targetX;
+                curY = targetY;
+                const fx = -curX * (curScale - 1) * 100;
+                const fy = -curY * (curScale - 1) * 100;
+                lobbyLoupeImg.style.transform = curScale <= 1.0001
+                    ? 'translate3d(0%, 0%, 0) scale(1)'
+                    : `translate3d(${fx.toFixed(3)}%, ${fy.toFixed(3)}%, 0) scale(${curScale.toFixed(4)})`;
+                rafId = 0;
+            } else {
+                rafId = requestAnimationFrame(tickLoupe);
+            }
+        }
+
+        function startLoupe() {
+            if (!rafId) rafId = requestAnimationFrame(tickLoupe);
+        }
+
+        lobbyLoupeStage.addEventListener('mouseenter', e => {
+            isHover = true;
+            targetScale = 3.0;
+            setCursorTarget(e.clientX, e.clientY);
+            lobbyFrame.classList.add('is-zooming');
+            updateLoupeHint();
+            startLoupe();
+        });
+
+        lobbyLoupeStage.addEventListener('mousemove', e => {
+            if (!isHover) {
+                isHover = true;
+                targetScale = 3.0;
+                lobbyFrame.classList.add('is-zooming');
+                updateLoupeHint();
+            }
+            setCursorTarget(e.clientX, e.clientY);
+            startLoupe();
+        });
+
+        lobbyLoupeStage.addEventListener('wheel', e => {
+            if (!isHover) return;
+            e.preventDefault();
+            const dir = -Math.sign(e.deltaY);
+            if (!dir) return;
+            const step = Math.min(0.45, Math.max(0.25, Math.abs(e.deltaY) * 0.0035));
+            targetScale = Math.max(3.0, Math.min(5.0, targetScale + dir * step));
+            setCursorTarget(e.clientX, e.clientY);
+            updateLoupeHint();
+            startLoupe();
+        }, { passive: false });
+
+        lobbyLoupeStage.addEventListener('mouseleave', () => {
+            isHover = false;
+            targetScale = 1.0;
+            targetX = 0.5;
+            targetY = 0.5;
+            lobbyFrame.classList.remove('is-zooming');
+            updateLoupeHint();
+            startLoupe();
+        });
+    }
 
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
