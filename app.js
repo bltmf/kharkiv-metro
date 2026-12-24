@@ -570,45 +570,22 @@
         trainBtns.forEach((b, i) => b.classList.toggle('is-active', i === idx));
     }
 
-    function smoothstep(t) {
-        const x = clamp01(t);
-        return x * x * (3 - 2 * x);
-    }
-
     function updateTrainCarousel(tp) {
         if (!trainCarouselTrack) return;
         const vw = window.innerWidth;
 
-        // Smooth scroll-linked horizontal slide with gentle dwell plateaus at each train:
-        // 0.00..0.14 -> hold Slide 0 (Еж3)
-        // 0.14..0.42 -> smooth slide 0 -> 1
-        // 0.42..0.58 -> hold Slide 1 (81-7036)
-        // 0.58..0.86 -> smooth slide 1 -> 2
-        // 0.86..1.00 -> hold Slide 2 (81-718.2)
-        let pos = 0;
-        if (tp <= 0.14) {
-            pos = 0;
-        } else if (tp < 0.42) {
-            pos = smoothstep((tp - 0.14) / 0.28);
-        } else if (tp <= 0.58) {
-            pos = 1;
-        } else if (tp < 0.86) {
-            pos = 1 + smoothstep((tp - 0.58) / 0.28);
-        } else {
-            pos = 2;
-        }
-
-        if (prefersReduced) {
-            pos = tp < 0.33 ? 0 : tp < 0.67 ? 1 : 2;
-        }
-
-        trainCarouselTrack.style.transform = `translate3d(${-(pos * vw).toFixed(1)}px, 0, 0)`;
-        applyTrainMeta(pos < 0.5 ? 0 : pos < 1.5 ? 1 : 2);
+        // Instant snappy discrete switch on minimal scroll:
+        // 0.00..0.33 -> Slide 0 (Еж3)
+        // 0.33..0.67 -> Slide 1 (81-7036)
+        // 0.67..1.00 -> Slide 2 (81-718.2)
+        const slideIdx = tp < 0.33 ? 0 : tp < 0.67 ? 1 : 2;
+        trainCarouselTrack.style.transform = `translate3d(${-(slideIdx * vw)}px, 0, 0)`;
+        applyTrainMeta(slideIdx);
     }
 
     trainBtns.forEach(b => b.addEventListener('click', () => {
         const s = Number(b.dataset.trainStep);
-        scrollToTrackProgress(trainCarousel, [0.05, 0.50, 0.94][s]);
+        scrollToTrackProgress(trainCarousel, [0.06, 0.50, 0.94][s]);
     }));
 
     window.addEventListener('scroll', onScroll, { passive: true });
