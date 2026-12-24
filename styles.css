@@ -890,7 +890,7 @@ a {
 /* Scroll-driven 3-train photorealistic interior carousel (Еж3 -> 81-7036 -> 81-718.2) */
 .track-train-carousel {
     position: relative;
-    height: 175vh;
+    height: 235vh;
     border-top: 1px solid var(--hairline);
     background: #07090B;
 }
@@ -913,7 +913,7 @@ a {
     display: flex;
     height: 100%;
     will-change: transform;
-    transition: transform 0.48s var(--ease);
+    transition: transform 0.62s var(--ease);
 }
 .train-slide {
     flex: none;
